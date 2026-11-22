@@ -1,0 +1,41 @@
+product_id,product_name,product_group,unit,list_price_2025_eur,list_price_2026_eur
+P001,Hex bolt M8x40 zinc-plated,Fasteners,box of 100,66.42,69.20
+P002,Hex bolt M12x60 zinc-plated,Fasteners,box of 50,110.00,114.83
+P003,Hex nut M8 stainless A2,Fasteners,box of 200,90.83,94.38
+P004,Self-locking nut M12,Fasteners,box of 100,130.88,140.57
+P005,Washer DIN 125 M10,Fasteners,box of 500,11.26,11.73
+P006,Socket head cap screw M6x20,Fasteners,box of 200,16.58,17.29
+P007,Wood screw 5x50 Torx,Fasteners,box of 200,29.42,29.42
+P008,Threaded rod M10 1 m,Fasteners,piece,101.37,105.70
+P009,Deep groove ball bearing 6204-2RS,Bearings,piece,75.52,78.38
+P010,Deep groove ball bearing 6305-2Z,Bearings,piece,92.98,98.56
+P011,Tapered roller bearing 30206,Bearings,piece,87.28,90.54
+P012,Pillow block bearing UCP 205,Bearings,piece,15.29,16.54
+P013,Needle bearing HK 2016,Bearings,piece,88.46,91.78
+P014,Spherical roller bearing 22210,Bearings,piece,7.54,7.82
+P015,Linear bearing LM20UU,Bearings,piece,54.86,56.23
+P016,Thrust ball bearing 51105,Bearings,piece,126.48,131.35
+P017,Radial shaft seal 45x62x8,Seals,piece,119.91,124.44
+P018,Radial shaft seal 30x47x7,Seals,piece,34.30,35.67
+P019,O-ring kit NBR 382 pieces,Seals,kit,119.64,130.53
+P020,O-ring 50x3 FKM,Seals,bag of 10,111.43,115.77
+P021,Flat gasket DN 50 PTFE,Seals,piece,113.85,118.14
+P022,Hydraulic rod seal 40x50x6,Seals,piece,118.25,118.25
+P023,V-ring seal VA 60,Seals,piece,123.68,128.22
+P024,Sealing tape PTFE 12 mm,Seals,roll,16.50,17.14
+P025,Push-in fitting straight 8 mm,Pneumatic fittings,bag of 10,105.49,109.29
+P026,Push-in fitting elbow 6 mm,Pneumatic fittings,bag of 10,122.07,126.47
+P027,Quick coupling DN 7.2,Pneumatic fittings,piece,43.85,45.57
+P028,Compressed-air hose PU 8x6 25 m,Pneumatic fittings,roll,79.50,87.69
+P029,Solenoid valve 5/2 G1/4,Pneumatic fittings,piece,47.64,49.72
+P030,Pressure regulator G1/2,Pneumatic fittings,piece,9.57,10.10
+P031,Silencer G1/4 sintered bronze,Pneumatic fittings,bag of 5,33.55,34.97
+P032,Pneumatic cylinder 32x100,Pneumatic fittings,piece,17.59,18.25
+P033,Nitrile disposable gloves size L,Safety gloves,box of 100,86.21,96.90
+P034,Nitrile disposable gloves size M,Safety gloves,box of 100,82.60,86.21
+P035,Cut-resistant gloves level C size 9,Safety gloves,pair,86.49,89.94
+P036,Cut-resistant gloves level C size 10,Safety gloves,pair,54.00,56.70
+P037,Leather welding gloves,Safety gloves,pair,113.23,117.82
+P038,Chemical-resistant gloves butyl,Safety gloves,pair,109.24,110.88
+P039,Winter work gloves lined,Safety gloves,pair,66.07,68.93
+P040,Assembly gloves PU-coated size 9,Safety gloves,pair of 12,8.36,8.71

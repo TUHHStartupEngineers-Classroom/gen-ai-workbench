@@ -1,0 +1,1540 @@
+row_id,month,region,product_group,customer_segment,doc_type,amount_eur
+1,2025-01,North,Fasteners,manufacturer,invoice,90674
+2,2025-01,North,Fasteners,workshop,invoice,36947
+3,2025-01,North,Fasteners,retailer,invoice,42124
+4,2025-01,North,Bearings,manufacturer,invoice,84424
+5,2025-01,North,Bearings,workshop,invoice,26491
+6,2025-01,North,Bearings,retailer,invoice,33614
+7,2025-01,North,Seals,manufacturer,invoice,63062
+8,2025-01,North,Seals,workshop,invoice,29658
+9,2025-01,North,Seals,workshop,credit_note,-8197
+10,2025-01,North,Seals,retailer,invoice,32220
+11,2025-01,North,Seals,retailer,credit_note,-8905
+12,2025-01,North,Pneumatics,manufacturer,invoice,43081
+13,2025-01,North,Pneumatics,workshop,invoice,11907
+14,2025-01,North,Pneumatics,retailer,invoice,20331
+15,2025-01,North,Pneumatics,retailer,credit_note,-5619
+16,2025-01,North,Safety gloves,manufacturer,invoice,30629
+17,2025-01,North,Safety gloves,workshop,invoice,17379
+18,2025-01,North,Safety gloves,retailer,invoice,21984
+19,2025-01,West,Fasteners,manufacturer,invoice,71715
+20,2025-01,West,Fasteners,workshop,invoice,29465
+21,2025-01,West,Fasteners,retailer,invoice,33138
+22,2025-01,West,Bearings,manufacturer,invoice,65937
+23,2025-01,West,Bearings,workshop,invoice,19461
+24,2025-01,West,Bearings,retailer,invoice,35065
+25,2025-01,West,Bearings,retailer,credit_note,-10626
+26,2025-01,West,Seals,manufacturer,invoice,48431
+27,2025-01,West,Seals,workshop,invoice,24411
+28,2025-01,West,Seals,workshop,credit_note,-7397
+29,2025-01,West,Seals,retailer,invoice,17818
+30,2025-01,West,Pneumatics,manufacturer,invoice,39750
+31,2025-01,West,Pneumatics,workshop,invoice,11815
+32,2025-01,West,Pneumatics,retailer,invoice,13651
+33,2025-01,West,Safety gloves,manufacturer,invoice,28410
+34,2025-01,West,Safety gloves,workshop,invoice,15457
+35,2025-01,West,Safety gloves,retailer,invoice,18733
+36,2025-01,South,Fasteners,manufacturer,invoice,76061
+37,2025-01,South,Fasteners,workshop,invoice,30382
+38,2025-01,South,Fasteners,retailer,invoice,47366
+39,2025-01,South,Fasteners,retailer,credit_note,-12768
+40,2025-01,South,Bearings,manufacturer,invoice,75639
+41,2025-01,South,Bearings,workshop,invoice,29137
+42,2025-01,South,Bearings,workshop,credit_note,-7854
+43,2025-01,South,Bearings,retailer,invoice,27810
+44,2025-01,South,Seals,manufacturer,invoice,48725
+45,2025-01,South,Seals,workshop,invoice,16887
+46,2025-01,South,Seals,retailer,invoice,17549
+47,2025-01,South,Pneumatics,manufacturer,invoice,45115
+48,2025-01,South,Pneumatics,workshop,invoice,13749
+49,2025-01,South,Pneumatics,retailer,invoice,16278
+50,2025-01,South,Safety gloves,manufacturer,invoice,31611
+51,2025-01,South,Safety gloves,workshop,invoice,17863
+52,2025-01,South,Safety gloves,retailer,invoice,23211
+53,2025-01,Export,Fasteners,manufacturer,invoice,51.1
+54,2025-01,Export,Fasteners,workshop,invoice,20.6
+55,2025-01,Export,Fasteners,retailer,invoice,24.3
+56,2025-01,Export,Bearings,manufacturer,invoice,47.4
+57,2025-01,Export,Bearings,workshop,invoice,13.9
+58,2025-01,Export,Bearings,retailer,invoice,17.9
+59,2025-01,Export,Seals,manufacturer,invoice,35.2
+60,2025-01,Export,Seals,workshop,invoice,12.2
+61,2025-01,Export,Seals,retailer,invoice,12.8
+62,2025-01,Export,Pneumatics,manufacturer,invoice,35.5
+63,2025-01,Export,Pneumatics,workshop,invoice,18.0
+64,2025-01,Export,Pneumatics,workshop,credit_note,-7.8
+65,2025-01,Export,Pneumatics,retailer,invoice,12.2
+66,2025-01,Export,Safety gloves,manufacturer,invoice,12.0
+67,2025-01,Export,Safety gloves,workshop,invoice,6.3
+68,2025-01,Export,Safety gloves,retailer,invoice,14.6
+69,2025-01,Export,Safety gloves,retailer,credit_note,-6.3
+70,2025-02,North,Fasteners,manufacturer,invoice,100913
+71,2025-02,North,Fasteners,workshop,invoice,38256
+72,2025-02,North,Fasteners,retailer,invoice,44282
+73,2025-02,North,Bearings,manufacturer,invoice,114681
+74,2025-02,North,Bearings,manufacturer,credit_note,-21724
+75,2025-02,North,Bearings,workshop,invoice,27082
+76,2025-02,North,Bearings,retailer,invoice,34608
+77,2025-02,North,Seals,manufacturer,invoice,66641
+78,2025-02,North,Seals,workshop,invoice,21835
+79,2025-02,North,Seals,retailer,invoice,23213
+80,2025-02,North,Pneumatics,manufacturer,invoice,42126
+81,2025-02,North,Pneumatics,workshop,invoice,12494
+82,2025-02,North,Pneumatics,retailer,invoice,18789
+83,2025-02,North,Pneumatics,retailer,credit_note,-3559
+84,2025-02,North,Safety gloves,manufacturer,invoice,33038
+85,2025-02,North,Safety gloves,workshop,invoice,17806
+86,2025-02,North,Safety gloves,retailer,invoice,22807
+87,2025-02,West,Fasteners,manufacturer,invoice,76293
+88,2025-02,West,Fasteners,workshop,invoice,30513
+89,2025-02,West,Fasteners,retailer,invoice,34756
+90,2025-02,West,Bearings,manufacturer,invoice,73194
+91,2025-02,West,Bearings,workshop,invoice,21716
+92,2025-02,West,Bearings,retailer,invoice,27029
+93,2025-02,West,Seals,manufacturer,invoice,67181
+94,2025-02,West,Seals,manufacturer,credit_note,-16197
+95,2025-02,West,Seals,workshop,invoice,22481
+96,2025-02,West,Seals,workshop,credit_note,-5420
+97,2025-02,West,Seals,retailer,invoice,19006
+98,2025-02,West,Pneumatics,manufacturer,invoice,42082
+99,2025-02,West,Pneumatics,workshop,invoice,11889
+100,2025-02,West,Pneumatics,retailer,invoice,14164
+101,2025-02,West,Safety gloves,manufacturer,invoice,28383
+102,2025-02,West,Safety gloves,workshop,invoice,16062
+103,2025-02,West,Safety gloves,retailer,invoice,20287
+104,2025-02,South,Fasteners,manufacturer,invoice,83825
+105,2025-02,South,Fasteners,workshop,invoice,49563
+106,2025-02,South,Fasteners,workshop,credit_note,-16541
+107,2025-02,South,Fasteners,retailer,invoice,35753
+108,2025-02,South,Bearings,manufacturer,invoice,74802
+109,2025-02,South,Bearings,workshop,invoice,23324
+110,2025-02,South,Bearings,retailer,invoice,27947
+111,2025-02,South,Seals,manufacturer,invoice,53190
+112,2025-02,South,Seals,workshop,invoice,17978
+113,2025-02,South,Seals,retailer,invoice,18297
+114,2025-02,South,Pneumatics,manufacturer,invoice,46070
+115,2025-02,South,Pneumatics,workshop,invoice,21951
+116,2025-02,South,Pneumatics,workshop,credit_note,-7326
+117,2025-02,South,Pneumatics,retailer,invoice,16147
+118,2025-02,South,Safety gloves,manufacturer,invoice,33952
+119,2025-02,South,Safety gloves,workshop,invoice,18118
+120,2025-02,South,Safety gloves,retailer,invoice,24344
+121,2025-02,Export,Fasteners,manufacturer,invoice,56.3
+122,2025-02,Export,Fasteners,workshop,invoice,21.5
+123,2025-02,Export,Fasteners,retailer,invoice,24.7
+124,2025-02,Export,Bearings,manufacturer,invoice,49.9
+125,2025-02,Export,Bearings,workshop,invoice,15.4
+126,2025-02,Export,Bearings,retailer,invoice,19.3
+127,2025-02,Export,Seals,manufacturer,invoice,36.2
+128,2025-02,Export,Seals,workshop,invoice,12.8
+129,2025-02,Export,Seals,retailer,invoice,14.3
+130,2025-02,Export,Pneumatics,manufacturer,invoice,36.5
+131,2025-02,Export,Pneumatics,workshop,invoice,20.5
+132,2025-02,Export,Pneumatics,workshop,credit_note,-9.5
+133,2025-02,Export,Pneumatics,retailer,invoice,12.8
+134,2025-02,Export,Safety gloves,manufacturer,invoice,12.5
+135,2025-02,Export,Safety gloves,workshop,invoice,12.5
+136,2025-02,Export,Safety gloves,workshop,credit_note,-5.8
+137,2025-02,Export,Safety gloves,retailer,invoice,8.8
+138,2025-03,North,Fasteners,manufacturer,invoice,112421
+139,2025-03,North,Fasteners,workshop,invoice,42592
+140,2025-03,North,Fasteners,retailer,invoice,47683
+141,2025-03,North,Bearings,manufacturer,invoice,98755
+142,2025-03,North,Bearings,workshop,invoice,29692
+143,2025-03,North,Bearings,retailer,invoice,38463
+144,2025-03,North,Seals,manufacturer,invoice,72786
+145,2025-03,North,Seals,workshop,invoice,25184
+146,2025-03,North,Seals,retailer,invoice,43401
+147,2025-03,North,Seals,retailer,credit_note,-16490
+148,2025-03,North,Pneumatics,manufacturer,invoice,47756
+149,2025-03,North,Pneumatics,workshop,invoice,14328
+150,2025-03,North,Pneumatics,retailer,invoice,16953
+151,2025-03,North,Safety gloves,manufacturer,invoice,34287
+152,2025-03,North,Safety gloves,workshop,invoice,30204
+153,2025-03,North,Safety gloves,workshop,credit_note,-11476
+154,2025-03,North,Safety gloves,retailer,invoice,25448
+155,2025-03,West,Fasteners,manufacturer,invoice,87573
+156,2025-03,West,Fasteners,workshop,invoice,34664
+157,2025-03,West,Fasteners,retailer,invoice,37594
+158,2025-03,West,Bearings,manufacturer,invoice,77340
+159,2025-03,West,Bearings,workshop,invoice,23620
+160,2025-03,West,Bearings,retailer,invoice,29034
+161,2025-03,West,Seals,manufacturer,invoice,71932
+162,2025-03,West,Seals,manufacturer,credit_note,-18277
+163,2025-03,West,Seals,workshop,invoice,19209
+164,2025-03,West,Seals,retailer,invoice,20447
+165,2025-03,West,Pneumatics,manufacturer,invoice,45057
+166,2025-03,West,Pneumatics,workshop,invoice,18363
+167,2025-03,West,Pneumatics,workshop,credit_note,-4666
+168,2025-03,West,Pneumatics,retailer,invoice,16234
+169,2025-03,West,Safety gloves,manufacturer,invoice,30625
+170,2025-03,West,Safety gloves,workshop,invoice,17708
+171,2025-03,West,Safety gloves,retailer,invoice,22697
+172,2025-03,South,Fasteners,manufacturer,invoice,87072
+173,2025-03,South,Fasteners,workshop,invoice,50614
+174,2025-03,South,Fasteners,workshop,credit_note,-14382
+175,2025-03,South,Fasteners,retailer,invoice,40370
+176,2025-03,South,Bearings,manufacturer,invoice,82312
+177,2025-03,South,Bearings,workshop,invoice,36248
+178,2025-03,South,Bearings,workshop,credit_note,-10300
+179,2025-03,South,Bearings,retailer,invoice,31582
+180,2025-03,South,Seals,manufacturer,invoice,55248
+181,2025-03,South,Seals,workshop,invoice,20350
+182,2025-03,South,Seals,retailer,invoice,20148
+183,2025-03,South,Pneumatics,manufacturer,invoice,52739
+184,2025-03,South,Pneumatics,workshop,invoice,16336
+185,2025-03,South,Pneumatics,retailer,invoice,18063
+186,2025-03,South,Safety gloves,manufacturer,invoice,37303
+187,2025-03,South,Safety gloves,workshop,invoice,19641
+188,2025-03,South,Safety gloves,retailer,invoice,25563
+189,2025-03,Export,Fasteners,manufacturer,invoice,69.9
+190,2025-03,Export,Fasteners,manufacturer,credit_note,-9.5
+191,2025-03,Export,Fasteners,workshop,invoice,28.0
+192,2025-03,Export,Fasteners,workshop,credit_note,-3.8
+193,2025-03,Export,Fasteners,retailer,invoice,27.0
+194,2025-03,Export,Bearings,manufacturer,invoice,54.3
+195,2025-03,Export,Bearings,workshop,invoice,16.5
+196,2025-03,Export,Bearings,retailer,invoice,23.6
+197,2025-03,Export,Bearings,retailer,credit_note,-3.2
+198,2025-03,Export,Seals,manufacturer,invoice,40.1
+199,2025-03,Export,Seals,workshop,invoice,14.1
+200,2025-03,Export,Seals,retailer,invoice,15.3
+201,2025-03,Export,Pneumatics,manufacturer,invoice,42.5
+202,2025-03,Export,Pneumatics,workshop,invoice,12.5
+203,2025-03,Export,Pneumatics,retailer,invoice,14.2
+204,2025-03,Export,Safety gloves,manufacturer,invoice,13.7
+205,2025-03,Export,Safety gloves,workshop,invoice,7.5
+206,2025-03,Export,Safety gloves,retailer,invoice,9.8
+207,2025-04,North,Fasteners,manufacturer,invoice,99581
+208,2025-04,North,Fasteners,workshop,invoice,39415
+209,2025-04,North,Fasteners,retailer,invoice,48076
+210,2025-04,North,Bearings,manufacturer,invoice,105390
+211,2025-04,North,Bearings,manufacturer,credit_note,-12524
+212,2025-04,North,Bearings,workshop,invoice,27274
+213,2025-04,North,Bearings,retailer,invoice,38502
+214,2025-04,North,Bearings,retailer,credit_note,-4575
+215,2025-04,North,Seals,manufacturer,invoice,68326
+216,2025-04,North,Seals,workshop,invoice,23589
+217,2025-04,North,Seals,retailer,invoice,24520
+218,2025-04,North,Pneumatics,manufacturer,invoice,49872
+219,2025-04,North,Pneumatics,manufacturer,credit_note,-5926
+220,2025-04,North,Pneumatics,workshop,invoice,13044
+221,2025-04,North,Pneumatics,retailer,invoice,16493
+222,2025-04,North,Safety gloves,manufacturer,invoice,33164
+223,2025-04,North,Safety gloves,workshop,invoice,17754
+224,2025-04,North,Safety gloves,retailer,invoice,24581
+225,2025-04,West,Fasteners,manufacturer,invoice,83842
+226,2025-04,West,Fasteners,workshop,invoice,32402
+227,2025-04,West,Fasteners,retailer,invoice,36345
+228,2025-04,West,Bearings,manufacturer,invoice,71922
+229,2025-04,West,Bearings,workshop,invoice,35695
+230,2025-04,West,Bearings,workshop,credit_note,-13107
+231,2025-04,West,Bearings,retailer,invoice,26453
+232,2025-04,West,Seals,manufacturer,invoice,52163
+233,2025-04,West,Seals,workshop,invoice,17663
+234,2025-04,West,Seals,retailer,invoice,19765
+235,2025-04,West,Pneumatics,manufacturer,invoice,44235
+236,2025-04,West,Pneumatics,workshop,invoice,12667
+237,2025-04,West,Pneumatics,retailer,invoice,14691
+238,2025-04,West,Safety gloves,manufacturer,invoice,30954
+239,2025-04,West,Safety gloves,workshop,invoice,25970
+240,2025-04,West,Safety gloves,workshop,credit_note,-9536
+241,2025-04,West,Safety gloves,retailer,invoice,20636
+242,2025-04,South,Fasteners,manufacturer,invoice,91606
+243,2025-04,South,Fasteners,manufacturer,credit_note,-10103
+244,2025-04,South,Fasteners,workshop,invoice,34759
+245,2025-04,South,Fasteners,retailer,invoice,44119
+246,2025-04,South,Fasteners,retailer,credit_note,-4866
+247,2025-04,South,Bearings,manufacturer,invoice,90737
+248,2025-04,South,Bearings,manufacturer,credit_note,-10007
+249,2025-04,South,Bearings,workshop,invoice,24556
+250,2025-04,South,Bearings,retailer,invoice,29326
+251,2025-04,South,Seals,manufacturer,invoice,52110
+252,2025-04,South,Seals,workshop,invoice,18208
+253,2025-04,South,Seals,retailer,invoice,20250
+254,2025-04,South,Pneumatics,manufacturer,invoice,51754
+255,2025-04,South,Pneumatics,workshop,invoice,14444
+256,2025-04,South,Pneumatics,retailer,invoice,16938
+257,2025-04,South,Safety gloves,manufacturer,invoice,35372
+258,2025-04,South,Safety gloves,workshop,invoice,18853
+259,2025-04,South,Safety gloves,retailer,invoice,24978
+260,2025-04,Export,Fasteners,manufacturer,invoice,55.8
+261,2025-04,Export,Fasteners,workshop,invoice,27.1
+262,2025-04,Export,Fasteners,workshop,credit_note,-5.0
+263,2025-04,Export,Fasteners,retailer,invoice,25.4
+264,2025-04,Export,Bearings,manufacturer,invoice,52.5
+265,2025-04,Export,Bearings,workshop,invoice,15.1
+266,2025-04,Export,Bearings,retailer,invoice,19.5
+267,2025-04,Export,Seals,manufacturer,invoice,38.6
+268,2025-04,Export,Seals,workshop,invoice,14.1
+269,2025-04,Export,Seals,retailer,invoice,14.1
+270,2025-04,Export,Pneumatics,manufacturer,invoice,47.9
+271,2025-04,Export,Pneumatics,manufacturer,credit_note,-8.9
+272,2025-04,Export,Pneumatics,workshop,invoice,11.6
+273,2025-04,Export,Pneumatics,retailer,invoice,13.5
+274,2025-04,Export,Safety gloves,manufacturer,invoice,13.4
+275,2025-04,Export,Safety gloves,workshop,invoice,6.9
+276,2025-04,Export,Safety gloves,retailer,invoice,9.1
+277,2025-05,North,Fasteners,manufacturer,invoice,104361
+278,2025-05,North,Fasteners,workshop,invoice,39436
+279,2025-05,North,Fasteners,retailer,invoice,65632
+280,2025-05,North,Fasteners,retailer,credit_note,-17270
+281,2025-05,North,Bearings,manufacturer,invoice,96168
+282,2025-05,North,Bearings,workshop,invoice,28432
+283,2025-05,North,Bearings,retailer,invoice,33930
+284,2025-05,North,Seals,manufacturer,invoice,67119
+285,2025-05,North,Seals,workshop,invoice,30961
+286,2025-05,North,Seals,workshop,credit_note,-8147
+287,2025-05,North,Seals,retailer,invoice,24266
+288,2025-05,North,Pneumatics,manufacturer,invoice,46599
+289,2025-05,North,Pneumatics,workshop,invoice,13032
+290,2025-05,North,Pneumatics,retailer,invoice,15748
+291,2025-05,North,Safety gloves,manufacturer,invoice,34711
+292,2025-05,North,Safety gloves,workshop,invoice,19001
+293,2025-05,North,Safety gloves,retailer,invoice,23378
+294,2025-05,West,Fasteners,manufacturer,invoice,83299
+295,2025-05,West,Fasteners,workshop,invoice,32707
+296,2025-05,West,Fasteners,retailer,invoice,36534
+297,2025-05,West,Bearings,manufacturer,invoice,76471
+298,2025-05,West,Bearings,workshop,invoice,22254
+299,2025-05,West,Bearings,retailer,invoice,27152
+300,2025-05,West,Seals,manufacturer,invoice,50268
+301,2025-05,West,Seals,workshop,invoice,18102
+302,2025-05,West,Seals,retailer,invoice,18918
+303,2025-05,West,Pneumatics,manufacturer,invoice,59170
+304,2025-05,West,Pneumatics,manufacturer,credit_note,-14974
+305,2025-05,West,Pneumatics,workshop,invoice,13120
+306,2025-05,West,Pneumatics,retailer,invoice,20496
+307,2025-05,West,Pneumatics,retailer,credit_note,-5187
+308,2025-05,West,Safety gloves,manufacturer,invoice,29482
+309,2025-05,West,Safety gloves,workshop,invoice,16294
+310,2025-05,West,Safety gloves,retailer,invoice,21354
+311,2025-05,South,Fasteners,manufacturer,invoice,85468
+312,2025-05,South,Fasteners,workshop,invoice,34844
+313,2025-05,South,Fasteners,retailer,invoice,39547
+314,2025-05,South,Bearings,manufacturer,invoice,83052
+315,2025-05,South,Bearings,workshop,invoice,23272
+316,2025-05,South,Bearings,retailer,invoice,42508
+317,2025-05,South,Bearings,retailer,credit_note,-12943
+318,2025-05,South,Seals,manufacturer,invoice,54896
+319,2025-05,South,Seals,workshop,invoice,17883
+320,2025-05,South,Seals,retailer,invoice,19972
+321,2025-05,South,Pneumatics,manufacturer,invoice,50593
+322,2025-05,South,Pneumatics,workshop,invoice,15084
+323,2025-05,South,Pneumatics,retailer,invoice,16855
+324,2025-05,South,Safety gloves,manufacturer,invoice,35399
+325,2025-05,South,Safety gloves,workshop,invoice,27839
+326,2025-05,South,Safety gloves,workshop,credit_note,-8476
+327,2025-05,South,Safety gloves,retailer,invoice,24639
+328,2025-05,Export,Fasteners,manufacturer,invoice,56.8
+329,2025-05,Export,Fasteners,workshop,invoice,23.3
+330,2025-05,Export,Fasteners,retailer,invoice,26.2
+331,2025-05,Export,Bearings,manufacturer,invoice,63.4
+332,2025-05,Export,Bearings,manufacturer,credit_note,-10.9
+333,2025-05,Export,Bearings,workshop,invoice,19.1
+334,2025-05,Export,Bearings,workshop,credit_note,-3.3
+335,2025-05,Export,Bearings,retailer,invoice,19.5
+336,2025-05,Export,Seals,manufacturer,invoice,37.6
+337,2025-05,Export,Seals,workshop,invoice,13.5
+338,2025-05,Export,Seals,retailer,invoice,14.0
+339,2025-05,Export,Pneumatics,manufacturer,invoice,39.2
+340,2025-05,Export,Pneumatics,workshop,invoice,11.6
+341,2025-05,Export,Pneumatics,retailer,invoice,13.1
+342,2025-05,Export,Safety gloves,manufacturer,invoice,12.8
+343,2025-05,Export,Safety gloves,workshop,invoice,6.8
+344,2025-05,Export,Safety gloves,retailer,invoice,9.0
+345,2025-06,North,Fasteners,manufacturer,invoice,105645
+346,2025-06,North,Fasteners,workshop,invoice,52505
+347,2025-06,North,Fasteners,workshop,credit_note,-11913
+348,2025-06,North,Fasteners,retailer,invoice,48264
+349,2025-06,North,Bearings,manufacturer,invoice,93330
+350,2025-06,North,Bearings,workshop,invoice,29100
+351,2025-06,North,Bearings,retailer,invoice,47348
+352,2025-06,North,Bearings,retailer,credit_note,-10743
+353,2025-06,North,Seals,manufacturer,invoice,68328
+354,2025-06,North,Seals,workshop,invoice,23501
+355,2025-06,North,Seals,retailer,invoice,24474
+356,2025-06,North,Pneumatics,manufacturer,invoice,46287
+357,2025-06,North,Pneumatics,workshop,invoice,13830
+358,2025-06,North,Pneumatics,retailer,invoice,16109
+359,2025-06,North,Safety gloves,manufacturer,invoice,35565
+360,2025-06,North,Safety gloves,workshop,invoice,23544
+361,2025-06,North,Safety gloves,workshop,credit_note,-5342
+362,2025-06,North,Safety gloves,retailer,invoice,23600
+363,2025-06,West,Fasteners,manufacturer,invoice,84442
+364,2025-06,West,Fasteners,workshop,invoice,45645
+365,2025-06,West,Fasteners,workshop,credit_note,-11723
+366,2025-06,West,Fasteners,retailer,invoice,38726
+367,2025-06,West,Bearings,manufacturer,invoice,77555
+368,2025-06,West,Bearings,workshop,invoice,30830
+369,2025-06,West,Bearings,workshop,credit_note,-7918
+370,2025-06,West,Bearings,retailer,invoice,28009
+371,2025-06,West,Seals,manufacturer,invoice,54535
+372,2025-06,West,Seals,workshop,invoice,17891
+373,2025-06,West,Seals,retailer,invoice,18782
+374,2025-06,West,Pneumatics,manufacturer,invoice,44785
+375,2025-06,West,Pneumatics,workshop,invoice,13147
+376,2025-06,West,Pneumatics,retailer,invoice,14974
+377,2025-06,West,Safety gloves,manufacturer,invoice,31070
+378,2025-06,West,Safety gloves,workshop,invoice,15961
+379,2025-06,West,Safety gloves,retailer,invoice,21722
+380,2025-06,South,Fasteners,manufacturer,invoice,89027
+381,2025-06,South,Fasteners,workshop,invoice,35025
+382,2025-06,South,Fasteners,retailer,invoice,40494
+383,2025-06,South,Bearings,manufacturer,invoice,82233
+384,2025-06,South,Bearings,workshop,invoice,24148
+385,2025-06,South,Bearings,retailer,invoice,30364
+386,2025-06,South,Seals,manufacturer,invoice,52663
+387,2025-06,South,Seals,workshop,invoice,25319
+388,2025-06,South,Seals,workshop,credit_note,-6573
+389,2025-06,South,Seals,retailer,invoice,20001
+390,2025-06,South,Pneumatics,manufacturer,invoice,69807
+391,2025-06,South,Pneumatics,manufacturer,credit_note,-18123
+392,2025-06,South,Pneumatics,workshop,invoice,15213
+393,2025-06,South,Pneumatics,retailer,invoice,17884
+394,2025-06,South,Safety gloves,manufacturer,invoice,36034
+395,2025-06,South,Safety gloves,workshop,invoice,18800
+396,2025-06,South,Safety gloves,retailer,invoice,24353
+397,2025-06,Export,Fasteners,manufacturer,invoice,68.4
+398,2025-06,Export,Fasteners,manufacturer,credit_note,-8.9
+399,2025-06,Export,Fasteners,workshop,invoice,23.5
+400,2025-06,Export,Fasteners,retailer,invoice,25.6
+401,2025-06,Export,Bearings,manufacturer,invoice,54.8
+402,2025-06,Export,Bearings,workshop,invoice,15.3
+403,2025-06,Export,Bearings,retailer,invoice,19.4
+404,2025-06,Export,Seals,manufacturer,invoice,44.3
+405,2025-06,Export,Seals,manufacturer,credit_note,-5.8
+406,2025-06,Export,Seals,workshop,invoice,13.5
+407,2025-06,Export,Seals,retailer,invoice,15.2
+408,2025-06,Export,Pneumatics,manufacturer,invoice,38.0
+409,2025-06,Export,Pneumatics,workshop,invoice,12.1
+410,2025-06,Export,Pneumatics,retailer,invoice,14.0
+411,2025-06,Export,Safety gloves,manufacturer,invoice,13.0
+412,2025-06,Export,Safety gloves,workshop,invoice,7.5
+413,2025-06,Export,Safety gloves,retailer,invoice,9.1
+414,2025-07,North,Fasteners,manufacturer,invoice,102776
+415,2025-07,North,Fasteners,workshop,invoice,39176
+416,2025-07,North,Fasteners,retailer,invoice,46780
+417,2025-07,North,Bearings,manufacturer,invoice,96020
+418,2025-07,North,Bearings,workshop,invoice,28120
+419,2025-07,North,Bearings,retailer,invoice,45476
+420,2025-07,North,Bearings,retailer,credit_note,-11705
+421,2025-07,North,Seals,manufacturer,invoice,66694
+422,2025-07,North,Seals,workshop,invoice,23035
+423,2025-07,North,Seals,retailer,invoice,31636
+424,2025-07,North,Seals,retailer,credit_note,-8143
+425,2025-07,North,Pneumatics,manufacturer,invoice,44111
+426,2025-07,North,Pneumatics,workshop,invoice,13583
+427,2025-07,North,Pneumatics,retailer,invoice,15404
+428,2025-07,North,Safety gloves,manufacturer,invoice,34009
+429,2025-07,North,Safety gloves,workshop,invoice,18413
+430,2025-07,North,Safety gloves,retailer,invoice,30693
+431,2025-07,North,Safety gloves,retailer,credit_note,-7900
+432,2025-07,West,Fasteners,manufacturer,invoice,80339
+433,2025-07,West,Fasteners,workshop,invoice,32373
+434,2025-07,West,Fasteners,retailer,invoice,52630
+435,2025-07,West,Fasteners,retailer,credit_note,-16514
+436,2025-07,West,Bearings,manufacturer,invoice,74405
+437,2025-07,West,Bearings,workshop,invoice,22005
+438,2025-07,West,Bearings,retailer,invoice,25784
+439,2025-07,West,Seals,manufacturer,invoice,50593
+440,2025-07,West,Seals,workshop,invoice,17851
+441,2025-07,West,Seals,retailer,invoice,18149
+442,2025-07,West,Pneumatics,manufacturer,invoice,42087
+443,2025-07,West,Pneumatics,workshop,invoice,18561
+444,2025-07,West,Pneumatics,workshop,credit_note,-5824
+445,2025-07,West,Pneumatics,retailer,invoice,14050
+446,2025-07,West,Safety gloves,manufacturer,invoice,28952
+447,2025-07,West,Safety gloves,workshop,invoice,16790
+448,2025-07,West,Safety gloves,retailer,invoice,20231
+449,2025-07,South,Fasteners,manufacturer,invoice,99785
+450,2025-07,South,Fasteners,manufacturer,credit_note,-15608
+451,2025-07,South,Fasteners,workshop,invoice,32949
+452,2025-07,South,Fasteners,retailer,invoice,45022
+453,2025-07,South,Fasteners,retailer,credit_note,-7042
+454,2025-07,South,Bearings,manufacturer,invoice,79853
+455,2025-07,South,Bearings,workshop,invoice,23639
+456,2025-07,South,Bearings,retailer,invoice,28257
+457,2025-07,South,Seals,manufacturer,invoice,51775
+458,2025-07,South,Seals,workshop,invoice,18469
+459,2025-07,South,Seals,retailer,invoice,18569
+460,2025-07,South,Pneumatics,manufacturer,invoice,49463
+461,2025-07,South,Pneumatics,workshop,invoice,14609
+462,2025-07,South,Pneumatics,retailer,invoice,17031
+463,2025-07,South,Safety gloves,manufacturer,invoice,32455
+464,2025-07,South,Safety gloves,workshop,invoice,19174
+465,2025-07,South,Safety gloves,retailer,invoice,24659
+466,2025-07,Export,Fasteners,manufacturer,invoice,55.1
+467,2025-07,Export,Fasteners,workshop,invoice,21.9
+468,2025-07,Export,Fasteners,retailer,invoice,25.6
+469,2025-07,Export,Bearings,manufacturer,invoice,63.2
+470,2025-07,Export,Bearings,manufacturer,credit_note,-12.4
+471,2025-07,Export,Bearings,workshop,invoice,16.0
+472,2025-07,Export,Bearings,retailer,invoice,18.8
+473,2025-07,Export,Seals,manufacturer,invoice,37.3
+474,2025-07,Export,Seals,workshop,invoice,13.3
+475,2025-07,Export,Seals,retailer,invoice,14.3
+476,2025-07,Export,Pneumatics,manufacturer,invoice,38.8
+477,2025-07,Export,Pneumatics,workshop,invoice,11.6
+478,2025-07,Export,Pneumatics,retailer,invoice,12.9
+479,2025-07,Export,Safety gloves,manufacturer,invoice,12.5
+480,2025-07,Export,Safety gloves,workshop,invoice,7.0
+481,2025-07,Export,Safety gloves,retailer,invoice,11.3
+482,2025-07,Export,Safety gloves,retailer,credit_note,-2.2
+483,2025-08,North,Fasteners,manufacturer,invoice,89626
+484,2025-08,North,Fasteners,workshop,invoice,37155
+485,2025-08,North,Fasteners,retailer,invoice,41160
+486,2025-08,North,Bearings,manufacturer,invoice,81457
+487,2025-08,North,Bearings,workshop,invoice,33505
+488,2025-08,North,Bearings,workshop,credit_note,-9000
+489,2025-08,North,Bearings,retailer,invoice,30738
+490,2025-08,North,Seals,manufacturer,invoice,58832
+491,2025-08,North,Seals,workshop,invoice,20442
+492,2025-08,North,Seals,retailer,invoice,28364
+493,2025-08,North,Seals,retailer,credit_note,-7619
+494,2025-08,North,Pneumatics,manufacturer,invoice,40974
+495,2025-08,North,Pneumatics,workshop,invoice,12620
+496,2025-08,North,Pneumatics,retailer,invoice,13443
+497,2025-08,North,Safety gloves,manufacturer,invoice,28905
+498,2025-08,North,Safety gloves,workshop,invoice,16799
+499,2025-08,North,Safety gloves,retailer,invoice,29136
+500,2025-08,North,Safety gloves,retailer,credit_note,-7826
+501,2025-08,West,Fasteners,manufacturer,invoice,68170
+502,2025-08,West,Fasteners,workshop,invoice,28449
+503,2025-08,West,Fasteners,retailer,invoice,41424
+504,2025-08,West,Fasteners,retailer,credit_note,-8830
+505,2025-08,West,Bearings,manufacturer,invoice,63740
+506,2025-08,West,Bearings,workshop,invoice,20370
+507,2025-08,West,Bearings,retailer,invoice,23654
+508,2025-08,West,Seals,manufacturer,invoice,46946
+509,2025-08,West,Seals,workshop,invoice,16311
+510,2025-08,West,Seals,retailer,invoice,16114
+511,2025-08,West,Pneumatics,manufacturer,invoice,47782
+512,2025-08,West,Pneumatics,manufacturer,credit_note,-10186
+513,2025-08,West,Pneumatics,workshop,invoice,11164
+514,2025-08,West,Pneumatics,retailer,invoice,12987
+515,2025-08,West,Safety gloves,manufacturer,invoice,27105
+516,2025-08,West,Safety gloves,workshop,invoice,15058
+517,2025-08,West,Safety gloves,retailer,invoice,18990
+518,2025-08,South,Fasteners,manufacturer,invoice,74723
+519,2025-08,South,Fasteners,workshop,invoice,30770
+520,2025-08,South,Fasteners,retailer,invoice,32622
+521,2025-08,South,Bearings,manufacturer,invoice,69375
+522,2025-08,South,Bearings,workshop,invoice,28244
+523,2025-08,South,Bearings,workshop,credit_note,-6684
+524,2025-08,South,Bearings,retailer,invoice,33399
+525,2025-08,South,Bearings,retailer,credit_note,-7904
+526,2025-08,South,Seals,manufacturer,invoice,47054
+527,2025-08,South,Seals,workshop,invoice,16911
+528,2025-08,South,Seals,retailer,invoice,17092
+529,2025-08,South,Pneumatics,manufacturer,invoice,43013
+530,2025-08,South,Pneumatics,workshop,invoice,13326
+531,2025-08,South,Pneumatics,retailer,invoice,19635
+532,2025-08,South,Pneumatics,retailer,credit_note,-4647
+533,2025-08,South,Safety gloves,manufacturer,invoice,29519
+534,2025-08,South,Safety gloves,workshop,invoice,17287
+535,2025-08,South,Safety gloves,retailer,invoice,21589
+536,2025-08,Export,Fasteners,manufacturer,invoice,48.3
+537,2025-08,Export,Fasteners,workshop,invoice,20.3
+538,2025-08,Export,Fasteners,retailer,invoice,22.2
+539,2025-08,Export,Bearings,manufacturer,invoice,52.6
+540,2025-08,Export,Bearings,manufacturer,credit_note,-8.1
+541,2025-08,Export,Bearings,workshop,invoice,13.8
+542,2025-08,Export,Bearings,retailer,invoice,19.6
+543,2025-08,Export,Bearings,retailer,credit_note,-3.0
+544,2025-08,Export,Seals,manufacturer,invoice,34.9
+545,2025-08,Export,Seals,workshop,invoice,14.3
+546,2025-08,Export,Seals,workshop,credit_note,-2.2
+547,2025-08,Export,Seals,retailer,invoice,12.1
+548,2025-08,Export,Pneumatics,manufacturer,invoice,35.1
+549,2025-08,Export,Pneumatics,workshop,invoice,10.7
+550,2025-08,Export,Pneumatics,retailer,invoice,11.6
+551,2025-08,Export,Safety gloves,manufacturer,invoice,11.4
+552,2025-08,Export,Safety gloves,workshop,invoice,6.4
+553,2025-08,Export,Safety gloves,retailer,invoice,8.2
+554,2025-09,North,Fasteners,manufacturer,invoice,107978
+555,2025-09,North,Fasteners,workshop,invoice,45484
+556,2025-09,North,Fasteners,retailer,invoice,48292
+557,2025-09,North,Bearings,manufacturer,invoice,96740
+558,2025-09,North,Bearings,workshop,invoice,31448
+559,2025-09,North,Bearings,retailer,invoice,35956
+560,2025-09,North,Seals,manufacturer,invoice,67534
+561,2025-09,North,Seals,workshop,invoice,24388
+562,2025-09,North,Seals,retailer,invoice,26205
+563,2025-09,North,Pneumatics,manufacturer,invoice,60376
+564,2025-09,North,Pneumatics,manufacturer,credit_note,-14317
+565,2025-09,North,Pneumatics,workshop,invoice,14385
+566,2025-09,North,Pneumatics,retailer,invoice,15970
+567,2025-09,North,Safety gloves,manufacturer,invoice,45788
+568,2025-09,North,Safety gloves,manufacturer,credit_note,-10858
+569,2025-09,North,Safety gloves,workshop,invoice,20572
+570,2025-09,North,Safety gloves,retailer,invoice,24964
+571,2025-09,West,Fasteners,manufacturer,invoice,84635
+572,2025-09,West,Fasteners,workshop,invoice,47703
+573,2025-09,West,Fasteners,workshop,credit_note,-12015
+574,2025-09,West,Fasteners,retailer,invoice,38442
+575,2025-09,West,Bearings,manufacturer,invoice,79727
+576,2025-09,West,Bearings,workshop,invoice,32663
+577,2025-09,West,Bearings,workshop,credit_note,-8227
+578,2025-09,West,Bearings,retailer,invoice,28266
+579,2025-09,West,Seals,manufacturer,invoice,55349
+580,2025-09,West,Seals,workshop,invoice,19782
+581,2025-09,West,Seals,retailer,invoice,20446
+582,2025-09,West,Pneumatics,manufacturer,invoice,43242
+583,2025-09,West,Pneumatics,workshop,invoice,14006
+584,2025-09,West,Pneumatics,retailer,invoice,15889
+585,2025-09,West,Safety gloves,manufacturer,invoice,31210
+586,2025-09,West,Safety gloves,workshop,invoice,18007
+587,2025-09,West,Safety gloves,retailer,invoice,21824
+588,2025-09,South,Fasteners,manufacturer,invoice,87731
+589,2025-09,South,Fasteners,workshop,invoice,36725
+590,2025-09,South,Fasteners,retailer,invoice,38976
+591,2025-09,South,Bearings,manufacturer,invoice,84882
+592,2025-09,South,Bearings,workshop,invoice,25937
+593,2025-09,South,Bearings,retailer,invoice,45568
+594,2025-09,South,Bearings,retailer,credit_note,-13773
+595,2025-09,South,Seals,manufacturer,invoice,56126
+596,2025-09,South,Seals,workshop,invoice,19446
+597,2025-09,South,Seals,retailer,invoice,20314
+598,2025-09,South,Pneumatics,manufacturer,invoice,51054
+599,2025-09,South,Pneumatics,workshop,invoice,15539
+600,2025-09,South,Pneumatics,retailer,invoice,18766
+601,2025-09,South,Safety gloves,manufacturer,invoice,35938
+602,2025-09,South,Safety gloves,workshop,invoice,28638
+603,2025-09,South,Safety gloves,workshop,credit_note,-8656
+604,2025-09,South,Safety gloves,retailer,invoice,25164
+605,2025-09,Export,Fasteners,manufacturer,invoice,59.9
+606,2025-09,Export,Fasteners,workshop,invoice,24.7
+607,2025-09,Export,Fasteners,retailer,invoice,26.2
+608,2025-09,Export,Bearings,manufacturer,invoice,53.9
+609,2025-09,Export,Bearings,workshop,invoice,16.7
+610,2025-09,Export,Bearings,retailer,invoice,20.2
+611,2025-09,Export,Seals,manufacturer,invoice,50.4
+612,2025-09,Export,Seals,manufacturer,credit_note,-10.3
+613,2025-09,Export,Seals,workshop,invoice,15.0
+614,2025-09,Export,Seals,retailer,invoice,15.1
+615,2025-09,Export,Pneumatics,manufacturer,invoice,41.3
+616,2025-09,Export,Pneumatics,workshop,invoice,12.2
+617,2025-09,Export,Pneumatics,retailer,invoice,14.6
+618,2025-09,Export,Safety gloves,manufacturer,invoice,16.7
+619,2025-09,Export,Safety gloves,manufacturer,credit_note,-3.4
+620,2025-09,Export,Safety gloves,workshop,invoice,7.7
+621,2025-09,Export,Safety gloves,retailer,invoice,11.8
+622,2025-09,Export,Safety gloves,retailer,credit_note,-2.4
+623,2025-10,North,Fasteners,manufacturer,invoice,105092
+624,2025-10,North,Fasteners,workshop,invoice,44686
+625,2025-10,North,Fasteners,retailer,invoice,50751
+626,2025-10,North,Bearings,manufacturer,invoice,101752
+627,2025-10,North,Bearings,workshop,invoice,31665
+628,2025-10,North,Bearings,retailer,invoice,36961
+629,2025-10,North,Seals,manufacturer,invoice,95404
+630,2025-10,North,Seals,manufacturer,credit_note,-24287
+631,2025-10,North,Seals,workshop,invoice,26194
+632,2025-10,North,Seals,retailer,invoice,26777
+633,2025-10,North,Pneumatics,manufacturer,invoice,47016
+634,2025-10,North,Pneumatics,workshop,invoice,15640
+635,2025-10,North,Pneumatics,retailer,invoice,21903
+636,2025-10,North,Pneumatics,retailer,credit_note,-5576
+637,2025-10,North,Safety gloves,manufacturer,invoice,36917
+638,2025-10,North,Safety gloves,workshop,invoice,20234
+639,2025-10,North,Safety gloves,retailer,invoice,25023
+640,2025-10,West,Fasteners,manufacturer,invoice,87339
+641,2025-10,West,Fasteners,workshop,invoice,36869
+642,2025-10,West,Fasteners,retailer,invoice,49654
+643,2025-10,West,Fasteners,retailer,credit_note,-11696
+644,2025-10,West,Bearings,manufacturer,invoice,79561
+645,2025-10,West,Bearings,workshop,invoice,25733
+646,2025-10,West,Bearings,retailer,invoice,29169
+647,2025-10,West,Seals,manufacturer,invoice,56166
+648,2025-10,West,Seals,workshop,invoice,26044
+649,2025-10,West,Seals,workshop,credit_note,-6135
+650,2025-10,West,Seals,retailer,invoice,20498
+651,2025-10,West,Pneumatics,manufacturer,invoice,46803
+652,2025-10,West,Pneumatics,workshop,invoice,14639
+653,2025-10,West,Pneumatics,retailer,invoice,20502
+654,2025-10,West,Pneumatics,retailer,credit_note,-4829
+655,2025-10,West,Safety gloves,manufacturer,invoice,30675
+656,2025-10,West,Safety gloves,workshop,invoice,18249
+657,2025-10,West,Safety gloves,retailer,invoice,22250
+658,2025-10,South,Fasteners,manufacturer,invoice,90131
+659,2025-10,South,Fasteners,workshop,invoice,36647
+660,2025-10,South,Fasteners,retailer,invoice,42032
+661,2025-10,South,Bearings,manufacturer,invoice,85346
+662,2025-10,South,Bearings,workshop,invoice,26160
+663,2025-10,South,Bearings,retailer,invoice,47319
+664,2025-10,South,Bearings,retailer,credit_note,-14918
+665,2025-10,South,Seals,manufacturer,invoice,57366
+666,2025-10,South,Seals,workshop,invoice,20733
+667,2025-10,South,Seals,retailer,invoice,30124
+668,2025-10,South,Seals,retailer,credit_note,-9497
+669,2025-10,South,Pneumatics,manufacturer,invoice,53743
+670,2025-10,South,Pneumatics,workshop,invoice,16854
+671,2025-10,South,Pneumatics,retailer,invoice,19340
+672,2025-10,South,Safety gloves,manufacturer,invoice,38099
+673,2025-10,South,Safety gloves,workshop,invoice,21399
+674,2025-10,South,Safety gloves,retailer,invoice,26437
+675,2025-10,Export,Fasteners,manufacturer,invoice,62.4
+676,2025-10,Export,Fasteners,workshop,invoice,35.7
+677,2025-10,Export,Fasteners,workshop,credit_note,-9.6
+678,2025-10,Export,Fasteners,retailer,invoice,27.8
+679,2025-10,Export,Bearings,manufacturer,invoice,54.9
+680,2025-10,Export,Bearings,workshop,invoice,17.8
+681,2025-10,Export,Bearings,retailer,invoice,21.1
+682,2025-10,Export,Seals,manufacturer,invoice,41.0
+683,2025-10,Export,Seals,workshop,invoice,21.0
+684,2025-10,Export,Seals,workshop,credit_note,-5.7
+685,2025-10,Export,Seals,retailer,invoice,15.5
+686,2025-10,Export,Pneumatics,manufacturer,invoice,40.5
+687,2025-10,Export,Pneumatics,workshop,invoice,13.2
+688,2025-10,Export,Pneumatics,retailer,invoice,14.3
+689,2025-10,Export,Safety gloves,manufacturer,invoice,13.9
+690,2025-10,Export,Safety gloves,workshop,invoice,7.9
+691,2025-10,Export,Safety gloves,retailer,invoice,9.6
+692,2025-11,North,Fasteners,manufacturer,invoice,104459
+693,2025-11,North,Fasteners,workshop,invoice,44434
+694,2025-11,North,Fasteners,retailer,invoice,47422
+695,2025-11,North,Bearings,manufacturer,invoice,95277
+696,2025-11,North,Bearings,workshop,invoice,30222
+697,2025-11,North,Bearings,retailer,invoice,35810
+698,2025-11,North,Seals,manufacturer,invoice,66370
+699,2025-11,North,Seals,workshop,invoice,33485
+700,2025-11,North,Seals,workshop,credit_note,-7202
+701,2025-11,North,Seals,retailer,invoice,24880
+702,2025-11,North,Pneumatics,manufacturer,invoice,59416
+703,2025-11,North,Pneumatics,manufacturer,credit_note,-12779
+704,2025-11,North,Pneumatics,workshop,invoice,14338
+705,2025-11,North,Pneumatics,retailer,invoice,16466
+706,2025-11,North,Safety gloves,manufacturer,invoice,34384
+707,2025-11,North,Safety gloves,workshop,invoice,26449
+708,2025-11,North,Safety gloves,workshop,credit_note,-5689
+709,2025-11,North,Safety gloves,retailer,invoice,24753
+710,2025-11,West,Fasteners,manufacturer,invoice,85482
+711,2025-11,West,Fasteners,workshop,invoice,34515
+712,2025-11,West,Fasteners,retailer,invoice,38020
+713,2025-11,West,Bearings,manufacturer,invoice,76612
+714,2025-11,West,Bearings,workshop,invoice,24962
+715,2025-11,West,Bearings,retailer,invoice,27755
+716,2025-11,West,Seals,manufacturer,invoice,53413
+717,2025-11,West,Seals,workshop,invoice,19877
+718,2025-11,West,Seals,retailer,invoice,19719
+719,2025-11,West,Pneumatics,manufacturer,invoice,43242
+720,2025-11,West,Pneumatics,workshop,invoice,14396
+721,2025-11,West,Pneumatics,retailer,invoice,25728
+722,2025-11,West,Pneumatics,retailer,credit_note,-9783
+723,2025-11,West,Safety gloves,manufacturer,invoice,30896
+724,2025-11,West,Safety gloves,workshop,invoice,18405
+725,2025-11,West,Safety gloves,retailer,invoice,35352
+726,2025-11,West,Safety gloves,retailer,credit_note,-13443
+727,2025-11,South,Fasteners,manufacturer,invoice,86048
+728,2025-11,South,Fasteners,workshop,invoice,36443
+729,2025-11,South,Fasteners,retailer,invoice,38361
+730,2025-11,South,Bearings,manufacturer,invoice,101088
+731,2025-11,South,Bearings,manufacturer,credit_note,-17177
+732,2025-11,South,Bearings,workshop,invoice,27031
+733,2025-11,South,Bearings,retailer,invoice,37954
+734,2025-11,South,Bearings,retailer,credit_note,-6449
+735,2025-11,South,Seals,manufacturer,invoice,56570
+736,2025-11,South,Seals,workshop,invoice,20217
+737,2025-11,South,Seals,retailer,invoice,20797
+738,2025-11,South,Pneumatics,manufacturer,invoice,50189
+739,2025-11,South,Pneumatics,workshop,invoice,16169
+740,2025-11,South,Pneumatics,retailer,invoice,17240
+741,2025-11,South,Safety gloves,manufacturer,invoice,35362
+742,2025-11,South,Safety gloves,workshop,invoice,21638
+743,2025-11,South,Safety gloves,retailer,invoice,25839
+744,2025-11,Export,Fasteners,manufacturer,invoice,69.6
+745,2025-11,Export,Fasteners,manufacturer,credit_note,-10.9
+746,2025-11,Export,Fasteners,workshop,invoice,24.6
+747,2025-11,Export,Fasteners,retailer,invoice,26.7
+748,2025-11,Export,Bearings,manufacturer,invoice,52.0
+749,2025-11,Export,Bearings,workshop,invoice,17.4
+750,2025-11,Export,Bearings,retailer,invoice,20.6
+751,2025-11,Export,Seals,manufacturer,invoice,39.2
+752,2025-11,Export,Seals,workshop,invoice,15.2
+753,2025-11,Export,Seals,retailer,invoice,17.6
+754,2025-11,Export,Seals,retailer,credit_note,-2.8
+755,2025-11,Export,Pneumatics,manufacturer,invoice,38.2
+756,2025-11,Export,Pneumatics,workshop,invoice,12.6
+757,2025-11,Export,Pneumatics,retailer,invoice,14.0
+758,2025-11,Export,Safety gloves,manufacturer,invoice,13.5
+759,2025-11,Export,Safety gloves,workshop,invoice,9.0
+760,2025-11,Export,Safety gloves,workshop,credit_note,-1.4
+761,2025-11,Export,Safety gloves,retailer,invoice,9.2
+762,2025-12,North,Fasteners,manufacturer,invoice,85856
+763,2025-12,North,Fasteners,workshop,invoice,38113
+764,2025-12,North,Fasteners,retailer,invoice,39676
+765,2025-12,North,Bearings,manufacturer,invoice,76125
+766,2025-12,North,Bearings,workshop,invoice,24772
+767,2025-12,North,Bearings,retailer,invoice,29893
+768,2025-12,North,Seals,manufacturer,invoice,72170
+769,2025-12,North,Seals,manufacturer,credit_note,-16572
+770,2025-12,North,Seals,workshop,invoice,20678
+771,2025-12,North,Seals,retailer,invoice,20147
+772,2025-12,North,Pneumatics,manufacturer,invoice,37487
+773,2025-12,North,Pneumatics,workshop,invoice,12465
+774,2025-12,North,Pneumatics,retailer,invoice,13572
+775,2025-12,North,Safety gloves,manufacturer,invoice,27830
+776,2025-12,North,Safety gloves,workshop,invoice,16551
+777,2025-12,North,Safety gloves,retailer,invoice,25040
+778,2025-12,North,Safety gloves,retailer,credit_note,-5750
+779,2025-12,West,Fasteners,manufacturer,invoice,68792
+780,2025-12,West,Fasteners,workshop,invoice,39167
+781,2025-12,West,Fasteners,workshop,credit_note,-9308
+782,2025-12,West,Fasteners,retailer,invoice,29647
+783,2025-12,West,Bearings,manufacturer,invoice,60489
+784,2025-12,West,Bearings,workshop,invoice,20932
+785,2025-12,West,Bearings,retailer,invoice,30496
+786,2025-12,West,Bearings,retailer,credit_note,-7247
+787,2025-12,West,Seals,manufacturer,invoice,42160
+788,2025-12,West,Seals,workshop,invoice,15921
+789,2025-12,West,Seals,retailer,invoice,15779
+790,2025-12,West,Pneumatics,manufacturer,invoice,37274
+791,2025-12,West,Pneumatics,workshop,invoice,11466
+792,2025-12,West,Pneumatics,retailer,invoice,12710
+793,2025-12,West,Safety gloves,manufacturer,invoice,24319
+794,2025-12,West,Safety gloves,workshop,invoice,14434
+795,2025-12,West,Safety gloves,retailer,invoice,17599
+796,2025-12,South,Fasteners,manufacturer,invoice,73085
+797,2025-12,South,Fasteners,workshop,invoice,29679
+798,2025-12,South,Fasteners,retailer,invoice,33268
+799,2025-12,South,Bearings,manufacturer,invoice,64869
+800,2025-12,South,Bearings,workshop,invoice,22530
+801,2025-12,South,Bearings,retailer,invoice,25797
+802,2025-12,South,Seals,manufacturer,invoice,59522
+803,2025-12,South,Seals,manufacturer,credit_note,-14020
+804,2025-12,South,Seals,workshop,invoice,22026
+805,2025-12,South,Seals,workshop,credit_note,-5188
+806,2025-12,South,Seals,retailer,invoice,16704
+807,2025-12,South,Pneumatics,manufacturer,invoice,41942
+808,2025-12,South,Pneumatics,workshop,invoice,13626
+809,2025-12,South,Pneumatics,retailer,invoice,14363
+810,2025-12,South,Safety gloves,manufacturer,invoice,28441
+811,2025-12,South,Safety gloves,workshop,invoice,17461
+812,2025-12,South,Safety gloves,retailer,invoice,20555
+813,2025-12,Export,Fasteners,manufacturer,invoice,45.5
+814,2025-12,Export,Fasteners,workshop,invoice,21.3
+815,2025-12,Export,Fasteners,retailer,invoice,20.9
+816,2025-12,Export,Bearings,manufacturer,invoice,42.5
+817,2025-12,Export,Bearings,workshop,invoice,13.9
+818,2025-12,Export,Bearings,retailer,invoice,16.4
+819,2025-12,Export,Seals,manufacturer,invoice,33.4
+820,2025-12,Export,Seals,workshop,invoice,12.5
+821,2025-12,Export,Seals,retailer,invoice,18.0
+822,2025-12,Export,Seals,retailer,credit_note,-6.4
+823,2025-12,Export,Pneumatics,manufacturer,invoice,31.3
+824,2025-12,Export,Pneumatics,workshop,invoice,15.9
+825,2025-12,Export,Pneumatics,workshop,credit_note,-5.7
+826,2025-12,Export,Pneumatics,retailer,invoice,11.3
+827,2025-12,Export,Safety gloves,manufacturer,invoice,10.8
+828,2025-12,Export,Safety gloves,workshop,invoice,6.2
+829,2025-12,Export,Safety gloves,retailer,invoice,7.9
+830,2026-01,North,Fasteners,manufacturer,invoice,95270
+831,2026-01,North,Fasteners,workshop,invoice,40324
+832,2026-01,North,Fasteners,retailer,invoice,43821
+833,2026-01,North,Bearings,manufacturer,invoice,88220
+834,2026-01,North,Bearings,workshop,invoice,28623
+835,2026-01,North,Bearings,retailer,invoice,32900
+836,2026-01,North,Seals,manufacturer,invoice,65888
+837,2026-01,North,Seals,workshop,invoice,25707
+838,2026-01,North,Seals,retailer,invoice,25763
+839,2026-01,North,Pneumatic fittings,manufacturer,invoice,44352
+840,2026-01,North,Pneumatic fittings,workshop,invoice,23938
+841,2026-01,North,Pneumatic fittings,workshop,credit_note,-9234
+842,2026-01,North,Pneumatic fittings,retailer,invoice,15146
+843,2026-01,North,Safety gloves,manufacturer,invoice,32848
+844,2026-01,North,Safety gloves,workshop,invoice,18569
+845,2026-01,North,Safety gloves,retailer,invoice,35437
+846,2026-01,North,Safety gloves,retailer,credit_note,-13670
+847,2026-01,West,Fasteners,manufacturer,invoice,70893
+848,2026-01,West,Fasteners,workshop,invoice,32537
+849,2026-01,West,Fasteners,retailer,invoice,34353
+850,2026-01,West,Bearings,manufacturer,invoice,67738
+851,2026-01,West,Bearings,workshop,invoice,22704
+852,2026-01,West,Bearings,retailer,invoice,30716
+853,2026-01,West,Bearings,retailer,credit_note,-5201
+854,2026-01,West,Seals,manufacturer,invoice,52512
+855,2026-01,West,Seals,manufacturer,credit_note,-8891
+856,2026-01,West,Seals,workshop,invoice,17520
+857,2026-01,West,Seals,retailer,invoice,16283
+858,2026-01,West,Pneumatic fittings,manufacturer,invoice,41190
+859,2026-01,West,Pneumatic fittings,workshop,invoice,14147
+860,2026-01,West,Pneumatic fittings,retailer,invoice,14586
+861,2026-01,West,Safety gloves,manufacturer,invoice,26674
+862,2026-01,West,Safety gloves,workshop,invoice,20245
+863,2026-01,West,Safety gloves,workshop,credit_note,-3428
+864,2026-01,West,Safety gloves,retailer,invoice,19703
+865,2026-01,South,Fasteners,manufacturer,invoice,76146
+866,2026-01,South,Fasteners,workshop,invoice,34608
+867,2026-01,South,Fasteners,retailer,invoice,46365
+868,2026-01,South,Fasteners,retailer,credit_note,-11093
+869,2026-01,South,Bearings,manufacturer,invoice,78039
+870,2026-01,South,Bearings,workshop,invoice,24250
+871,2026-01,South,Bearings,retailer,invoice,28359
+872,2026-01,South,Seals,manufacturer,invoice,47440
+873,2026-01,South,Seals,workshop,invoice,24017
+874,2026-01,South,Seals,workshop,credit_note,-5746
+875,2026-01,South,Seals,retailer,invoice,22008
+876,2026-01,South,Seals,retailer,credit_note,-5265
+877,2026-01,South,Pneumatic fittings,manufacturer,invoice,49383
+878,2026-01,South,Pneumatic fittings,workshop,invoice,16061
+879,2026-01,South,Pneumatic fittings,retailer,invoice,16759
+880,2026-01,South,Safety gloves,manufacturer,invoice,32604
+881,2026-01,South,Safety gloves,workshop,invoice,19845
+882,2026-01,South,Safety gloves,retailer,invoice,22400
+883,2026-01,Export,Fasteners,manufacturer,invoice,62.4
+884,2026-01,Export,Fasteners,manufacturer,credit_note,-7.2
+885,2026-01,Export,Fasteners,workshop,invoice,24.7
+886,2026-01,Export,Fasteners,retailer,invoice,24.4
+887,2026-01,Export,Bearings,manufacturer,invoice,49.8
+888,2026-01,Export,Bearings,workshop,invoice,17.1
+889,2026-01,Export,Bearings,retailer,invoice,18.3
+890,2026-01,Export,Seals,manufacturer,invoice,35.3
+891,2026-01,Export,Seals,workshop,invoice,13.2
+892,2026-01,Export,Seals,retailer,invoice,13.1
+893,2026-01,Export,Pneumatic fittings,manufacturer,invoice,45.5
+894,2026-01,Export,Pneumatic fittings,manufacturer,credit_note,-5.3
+895,2026-01,Export,Pneumatic fittings,workshop,invoice,14.8
+896,2026-01,Export,Pneumatic fittings,workshop,credit_note,-1.7
+897,2026-01,Export,Pneumatic fittings,retailer,invoice,13.7
+898,2026-01,Export,Safety gloves,manufacturer,invoice,12.4
+899,2026-01,Export,Safety gloves,workshop,invoice,7.9
+900,2026-01,Export,Safety gloves,retailer,invoice,8.7
+901,2026-02,North,Fasteners,manufacturer,invoice,115240
+902,2026-02,North,Fasteners,manufacturer,credit_note,-15836
+903,2026-02,North,Fasteners,workshop,invoice,42511
+904,2026-02,North,Fasteners,retailer,invoice,44792
+905,2026-02,North,Bearings,manufacturer,invoice,88049
+906,2026-02,North,Bearings,workshop,invoice,29721
+907,2026-02,North,Bearings,retailer,invoice,33519
+908,2026-02,North,Seals,manufacturer,invoice,71622
+909,2026-02,North,Seals,workshop,invoice,32402
+910,2026-02,North,Seals,workshop,credit_note,-4453
+911,2026-02,North,Seals,retailer,invoice,26555
+912,2026-02,North,Pneumatic fittings,manufacturer,invoice,45267
+913,2026-02,North,Pneumatic fittings,workshop,invoice,15464
+914,2026-02,North,Pneumatic fittings,retailer,invoice,15654
+915,2026-02,North,Safety gloves,manufacturer,invoice,32100
+916,2026-02,North,Safety gloves,workshop,invoice,23088
+917,2026-02,North,Safety gloves,workshop,credit_note,-3173
+918,2026-02,North,Safety gloves,retailer,invoice,24093
+919,2026-02,West,Fasteners,manufacturer,invoice,75895
+920,2026-02,West,Fasteners,workshop,invoice,49174
+921,2026-02,West,Fasteners,workshop,credit_note,-14538
+922,2026-02,West,Fasteners,retailer,invoice,35866
+923,2026-02,West,Bearings,manufacturer,invoice,70696
+924,2026-02,West,Bearings,workshop,invoice,24002
+925,2026-02,West,Bearings,retailer,invoice,25877
+926,2026-02,West,Seals,manufacturer,invoice,48494
+927,2026-02,West,Seals,workshop,invoice,18526
+928,2026-02,West,Seals,retailer,invoice,17608
+929,2026-02,West,Pneumatic fittings,manufacturer,invoice,43802
+930,2026-02,West,Pneumatic fittings,workshop,invoice,21424
+931,2026-02,West,Pneumatic fittings,workshop,credit_note,-6334
+932,2026-02,West,Pneumatic fittings,retailer,invoice,14795
+933,2026-02,West,Safety gloves,manufacturer,invoice,29054
+934,2026-02,West,Safety gloves,workshop,invoice,17479
+935,2026-02,West,Safety gloves,retailer,invoice,20983
+936,2026-02,South,Fasteners,manufacturer,invoice,83370
+937,2026-02,South,Fasteners,workshop,invoice,36614
+938,2026-02,South,Fasteners,retailer,invoice,35238
+939,2026-02,South,Bearings,manufacturer,invoice,95605
+940,2026-02,South,Bearings,manufacturer,credit_note,-19828
+941,2026-02,South,Bearings,workshop,invoice,27164
+942,2026-02,South,Bearings,retailer,invoice,29540
+943,2026-02,South,Seals,manufacturer,invoice,47883
+944,2026-02,South,Seals,workshop,invoice,18918
+945,2026-02,South,Seals,retailer,invoice,21868
+946,2026-02,South,Seals,retailer,credit_note,-4535
+947,2026-02,South,Pneumatic fittings,manufacturer,invoice,51373
+948,2026-02,South,Pneumatic fittings,workshop,invoice,16677
+949,2026-02,South,Pneumatic fittings,retailer,invoice,17731
+950,2026-02,South,Safety gloves,manufacturer,invoice,35355
+951,2026-02,South,Safety gloves,workshop,invoice,21714
+952,2026-02,South,Safety gloves,retailer,invoice,24155
+953,2026-02,Export,Fasteners,manufacturer,invoice,54.7
+954,2026-02,Export,Fasteners,workshop,invoice,25.9
+955,2026-02,Export,Fasteners,retailer,invoice,25.4
+956,2026-02,Export,Bearings,manufacturer,invoice,54.0
+957,2026-02,Export,Bearings,workshop,invoice,18.2
+958,2026-02,Export,Bearings,retailer,invoice,19.5
+959,2026-02,Export,Seals,manufacturer,invoice,36.5
+960,2026-02,Export,Seals,workshop,invoice,14.5
+961,2026-02,Export,Seals,retailer,invoice,13.6
+962,2026-02,Export,Pneumatic fittings,manufacturer,invoice,42.5
+963,2026-02,Export,Pneumatic fittings,workshop,invoice,19.6
+964,2026-02,Export,Pneumatic fittings,workshop,credit_note,-5.9
+965,2026-02,Export,Pneumatic fittings,retailer,invoice,14.6
+966,2026-02,Export,Safety gloves,manufacturer,invoice,18.9
+967,2026-02,Export,Safety gloves,manufacturer,credit_note,-5.7
+968,2026-02,Export,Safety gloves,workshop,invoice,8.3
+969,2026-02,Export,Safety gloves,retailer,invoice,13.0
+970,2026-02,Export,Safety gloves,retailer,credit_note,-3.9
+971,2026-03,North,Fasteners,manufacturer,invoice,106724
+972,2026-03,North,Fasteners,workshop,invoice,48657
+973,2026-03,North,Fasteners,retailer,invoice,70109
+974,2026-03,North,Fasteners,retailer,credit_note,-20124
+975,2026-03,North,Bearings,manufacturer,invoice,104299
+976,2026-03,North,Bearings,workshop,invoice,34927
+977,2026-03,North,Bearings,retailer,invoice,38287
+978,2026-03,North,Seals,manufacturer,invoice,80159
+979,2026-03,North,Seals,workshop,invoice,29507
+980,2026-03,North,Seals,retailer,invoice,29576
+981,2026-03,North,Pneumatic fittings,manufacturer,invoice,50175
+982,2026-03,North,Pneumatic fittings,workshop,invoice,17268
+983,2026-03,North,Pneumatic fittings,retailer,invoice,24582
+984,2026-03,North,Pneumatic fittings,retailer,credit_note,-7056
+985,2026-03,North,Safety gloves,manufacturer,invoice,37440
+986,2026-03,North,Safety gloves,workshop,invoice,22006
+987,2026-03,North,Safety gloves,retailer,invoice,24968
+988,2026-03,West,Fasteners,manufacturer,invoice,86005
+989,2026-03,West,Fasteners,workshop,invoice,37619
+990,2026-03,West,Fasteners,retailer,invoice,37198
+991,2026-03,West,Bearings,manufacturer,invoice,78583
+992,2026-03,West,Bearings,workshop,invoice,26553
+993,2026-03,West,Bearings,retailer,invoice,37542
+994,2026-03,West,Bearings,retailer,credit_note,-7923
+995,2026-03,West,Seals,manufacturer,invoice,49972
+996,2026-03,West,Seals,workshop,invoice,20241
+997,2026-03,West,Seals,retailer,invoice,19027
+998,2026-03,West,Pneumatic fittings,manufacturer,invoice,60377
+999,2026-03,West,Pneumatic fittings,manufacturer,credit_note,-12742
+1000,2026-03,West,Pneumatic fittings,workshop,invoice,16305
+1001,2026-03,West,Pneumatic fittings,retailer,invoice,16726
+1002,2026-03,West,Safety gloves,manufacturer,invoice,32494
+1003,2026-03,West,Safety gloves,workshop,invoice,19944
+1004,2026-03,West,Safety gloves,retailer,invoice,21431
+1005,2026-03,South,Fasteners,manufacturer,invoice,85792
+1006,2026-03,South,Fasteners,workshop,invoice,54835
+1007,2026-03,South,Fasteners,workshop,credit_note,-15273
+1008,2026-03,South,Fasteners,retailer,invoice,39000
+1009,2026-03,South,Bearings,manufacturer,invoice,88347
+1010,2026-03,South,Bearings,workshop,invoice,39260
+1011,2026-03,South,Bearings,workshop,credit_note,-10935
+1012,2026-03,South,Bearings,retailer,invoice,32409
+1013,2026-03,South,Seals,manufacturer,invoice,51901
+1014,2026-03,South,Seals,workshop,invoice,21605
+1015,2026-03,South,Seals,retailer,invoice,18738
+1016,2026-03,South,Pneumatic fittings,manufacturer,invoice,53949
+1017,2026-03,South,Pneumatic fittings,workshop,invoice,18424
+1018,2026-03,South,Pneumatic fittings,retailer,invoice,19168
+1019,2026-03,South,Safety gloves,manufacturer,invoice,38546
+1020,2026-03,South,Safety gloves,workshop,invoice,23951
+1021,2026-03,South,Safety gloves,retailer,invoice,25633
+1022,2026-03,Export,Fasteners,manufacturer,invoice,61.1
+1023,2026-03,Export,Fasteners,workshop,invoice,28.3
+1024,2026-03,Export,Fasteners,retailer,invoice,28.0
+1025,2026-03,Export,Bearings,manufacturer,invoice,70.1
+1026,2026-03,Export,Bearings,manufacturer,credit_note,-11.5
+1027,2026-03,Export,Bearings,workshop,invoice,19.1
+1028,2026-03,Export,Bearings,retailer,invoice,26.1
+1029,2026-03,Export,Bearings,retailer,credit_note,-4.3
+1030,2026-03,Export,Seals,manufacturer,invoice,41.2
+1031,2026-03,Export,Seals,workshop,invoice,16.3
+1032,2026-03,Export,Seals,retailer,invoice,14.7
+1033,2026-03,Export,Pneumatic fittings,manufacturer,invoice,44.4
+1034,2026-03,Export,Pneumatic fittings,workshop,invoice,16.0
+1035,2026-03,Export,Pneumatic fittings,retailer,invoice,15.3
+1036,2026-03,Export,Safety gloves,manufacturer,invoice,14.9
+1037,2026-03,Export,Safety gloves,workshop,invoice,9.1
+1038,2026-03,Export,Safety gloves,retailer,invoice,10.4
+1039,2026-04,North,Fasteners,manufacturer,invoice,98526
+1040,2026-04,North,Fasteners,workshop,invoice,48386
+1041,2026-04,North,Fasteners,retailer,invoice,45673
+1042,2026-04,North,Bearings,manufacturer,invoice,93643
+1043,2026-04,North,Bearings,workshop,invoice,33380
+1044,2026-04,North,Bearings,retailer,invoice,35041
+1045,2026-04,North,Seals,manufacturer,invoice,70286
+1046,2026-04,North,Seals,workshop,invoice,46308
+1047,2026-04,North,Seals,workshop,credit_note,-17144
+1048,2026-04,North,Seals,retailer,invoice,25793
+1049,2026-04,North,Pneumatic fittings,manufacturer,invoice,48222
+1050,2026-04,North,Pneumatic fittings,workshop,invoice,16966
+1051,2026-04,North,Pneumatic fittings,retailer,invoice,26668
+1052,2026-04,North,Pneumatic fittings,retailer,credit_note,-9873
+1053,2026-04,North,Safety gloves,manufacturer,invoice,33016
+1054,2026-04,North,Safety gloves,workshop,invoice,20992
+1055,2026-04,North,Safety gloves,retailer,invoice,25031
+1056,2026-04,West,Fasteners,manufacturer,invoice,81574
+1057,2026-04,West,Fasteners,workshop,invoice,48867
+1058,2026-04,West,Fasteners,workshop,credit_note,-13314
+1059,2026-04,West,Fasteners,retailer,invoice,35515
+1060,2026-04,West,Bearings,manufacturer,invoice,73360
+1061,2026-04,West,Bearings,workshop,invoice,26163
+1062,2026-04,West,Bearings,retailer,invoice,28321
+1063,2026-04,West,Seals,manufacturer,invoice,46774
+1064,2026-04,West,Seals,workshop,invoice,26411
+1065,2026-04,West,Seals,workshop,credit_note,-7196
+1066,2026-04,West,Seals,retailer,invoice,17276
+1067,2026-04,West,Pneumatic fittings,manufacturer,invoice,45223
+1068,2026-04,West,Pneumatic fittings,workshop,invoice,15062
+1069,2026-04,West,Pneumatic fittings,retailer,invoice,16271
+1070,2026-04,West,Safety gloves,manufacturer,invoice,30455
+1071,2026-04,West,Safety gloves,workshop,invoice,18588
+1072,2026-04,West,Safety gloves,retailer,invoice,21594
+1073,2026-04,South,Fasteners,manufacturer,invoice,85474
+1074,2026-04,South,Fasteners,workshop,invoice,52823
+1075,2026-04,South,Fasteners,workshop,credit_note,-14272
+1076,2026-04,South,Fasteners,retailer,invoice,38289
+1077,2026-04,South,Bearings,manufacturer,invoice,78736
+1078,2026-04,South,Bearings,workshop,invoice,38567
+1079,2026-04,South,Bearings,workshop,credit_note,-10420
+1080,2026-04,South,Bearings,retailer,invoice,29964
+1081,2026-04,South,Seals,manufacturer,invoice,50042
+1082,2026-04,South,Seals,workshop,invoice,20632
+1083,2026-04,South,Seals,retailer,invoice,18716
+1084,2026-04,South,Pneumatic fittings,manufacturer,invoice,52306
+1085,2026-04,South,Pneumatic fittings,workshop,invoice,17871
+1086,2026-04,South,Pneumatic fittings,retailer,invoice,18930
+1087,2026-04,South,Safety gloves,manufacturer,invoice,35935
+1088,2026-04,South,Safety gloves,workshop,invoice,23084
+1089,2026-04,South,Safety gloves,retailer,invoice,24330
+1090,2026-04,Export,Fasteners,manufacturer,invoice,55.9
+1091,2026-04,Export,Fasteners,workshop,invoice,26.1
+1092,2026-04,Export,Fasteners,retailer,invoice,26.2
+1093,2026-04,Export,Bearings,manufacturer,invoice,56.1
+1094,2026-04,Export,Bearings,workshop,invoice,18.9
+1095,2026-04,Export,Bearings,retailer,invoice,20.0
+1096,2026-04,Export,Seals,manufacturer,invoice,49.0
+1097,2026-04,Export,Seals,manufacturer,credit_note,-11.8
+1098,2026-04,Export,Seals,workshop,invoice,14.5
+1099,2026-04,Export,Seals,retailer,invoice,13.4
+1100,2026-04,Export,Pneumatic fittings,manufacturer,invoice,40.9
+1101,2026-04,Export,Pneumatic fittings,workshop,invoice,14.6
+1102,2026-04,Export,Pneumatic fittings,retailer,invoice,14.8
+1103,2026-04,Export,Safety gloves,manufacturer,invoice,18.2
+1104,2026-04,Export,Safety gloves,manufacturer,credit_note,-4.4
+1105,2026-04,Export,Safety gloves,workshop,invoice,8.2
+1106,2026-04,Export,Safety gloves,retailer,invoice,9.4
+1107,2026-05,North,Fasteners,manufacturer,invoice,101281
+1108,2026-05,North,Fasteners,workshop,invoice,48544
+1109,2026-05,North,Fasteners,retailer,invoice,44580
+1110,2026-05,North,Bearings,manufacturer,invoice,93969
+1111,2026-05,North,Bearings,workshop,invoice,33753
+1112,2026-05,North,Bearings,retailer,invoice,35190
+1113,2026-05,North,Seals,manufacturer,invoice,71356
+1114,2026-05,North,Seals,manufacturer,credit_note,-186400
+1115,2026-05,North,Seals,workshop,invoice,29473
+1116,2026-05,North,Seals,retailer,invoice,27360
+1117,2026-05,North,Pneumatic fittings,manufacturer,invoice,54797
+1118,2026-05,North,Pneumatic fittings,manufacturer,credit_note,-8992
+1119,2026-05,North,Pneumatic fittings,workshop,invoice,19934
+1120,2026-05,North,Pneumatic fittings,workshop,credit_note,-3271
+1121,2026-05,North,Pneumatic fittings,retailer,invoice,16047
+1122,2026-05,North,Safety gloves,manufacturer,invoice,39892
+1123,2026-05,North,Safety gloves,manufacturer,credit_note,-6546
+1124,2026-05,North,Safety gloves,workshop,invoice,21044
+1125,2026-05,North,Safety gloves,retailer,invoice,23991
+1126,2026-05,West,Fasteners,manufacturer,invoice,79436
+1127,2026-05,West,Fasteners,workshop,invoice,35724
+1128,2026-05,West,Fasteners,retailer,invoice,37089
+1129,2026-05,West,Bearings,manufacturer,invoice,75362
+1130,2026-05,West,Bearings,workshop,invoice,25053
+1131,2026-05,West,Bearings,retailer,invoice,41071
+1132,2026-05,West,Bearings,retailer,credit_note,-13396
+1133,2026-05,West,Seals,manufacturer,invoice,48370
+1134,2026-05,West,Seals,workshop,invoice,19394
+1135,2026-05,West,Seals,retailer,invoice,17602
+1136,2026-05,West,Pneumatic fittings,manufacturer,invoice,43116
+1137,2026-05,West,Pneumatic fittings,workshop,invoice,16119
+1138,2026-05,West,Pneumatic fittings,retailer,invoice,24233
+1139,2026-05,West,Pneumatic fittings,retailer,credit_note,-7904
+1140,2026-05,West,Safety gloves,manufacturer,invoice,30329
+1141,2026-05,West,Safety gloves,workshop,invoice,18998
+1142,2026-05,West,Safety gloves,retailer,invoice,20923
+1143,2026-05,South,Fasteners,manufacturer,invoice,81635
+1144,2026-05,South,Fasteners,workshop,invoice,37730
+1145,2026-05,South,Fasteners,retailer,invoice,50416
+1146,2026-05,South,Fasteners,retailer,credit_note,-11419
+1147,2026-05,South,Bearings,manufacturer,invoice,82622
+1148,2026-05,South,Bearings,workshop,invoice,28034
+1149,2026-05,South,Bearings,retailer,invoice,29102
+1150,2026-05,South,Seals,manufacturer,invoice,50363
+1151,2026-05,South,Seals,workshop,invoice,19673
+1152,2026-05,South,Seals,retailer,invoice,22964
+1153,2026-05,South,Seals,retailer,credit_note,-5201
+1154,2026-05,South,Pneumatic fittings,manufacturer,invoice,52106
+1155,2026-05,South,Pneumatic fittings,workshop,invoice,18144
+1156,2026-05,South,Pneumatic fittings,retailer,invoice,18324
+1157,2026-05,South,Safety gloves,manufacturer,invoice,35047
+1158,2026-05,South,Safety gloves,workshop,invoice,22821
+1159,2026-05,South,Safety gloves,retailer,invoice,32091
+1160,2026-05,South,Safety gloves,retailer,credit_note,-7268
+1161,2026-05,Export,Fasteners,manufacturer,invoice,56.7
+1162,2026-05,Export,Fasteners,workshop,invoice,26.5
+1163,2026-05,Export,Fasteners,retailer,invoice,39.5
+1164,2026-05,Export,Fasteners,retailer,credit_note,-12.5
+1165,2026-05,Export,Bearings,manufacturer,invoice,54.5
+1166,2026-05,Export,Bearings,workshop,invoice,19.4
+1167,2026-05,Export,Bearings,retailer,invoice,20.3
+1168,2026-05,Export,Seals,manufacturer,invoice,37.0
+1169,2026-05,Export,Seals,workshop,invoice,15.1
+1170,2026-05,Export,Seals,retailer,invoice,13.2
+1171,2026-05,Export,Pneumatic fittings,manufacturer,invoice,42.8
+1172,2026-05,Export,Pneumatic fittings,workshop,invoice,14.3
+1173,2026-05,Export,Pneumatic fittings,retailer,invoice,15.4
+1174,2026-05,Export,Safety gloves,manufacturer,invoice,13.1
+1175,2026-05,Export,Safety gloves,workshop,invoice,12.6
+1176,2026-05,Export,Safety gloves,workshop,credit_note,-4.0
+1177,2026-05,Export,Safety gloves,retailer,invoice,9.2
+1178,2026-06,North,Fasteners,manufacturer,invoice,104564
+1179,2026-06,North,Fasteners,workshop,invoice,47839
+1180,2026-06,North,Fasteners,retailer,invoice,44634
+1181,2026-06,North,Bearings,manufacturer,invoice,117108
+1182,2026-06,North,Bearings,manufacturer,credit_note,-19781
+1183,2026-06,North,Bearings,workshop,invoice,33578
+1184,2026-06,North,Bearings,retailer,invoice,35327
+1185,2026-06,North,Seals,manufacturer,invoice,76702
+1186,2026-06,North,Seals,workshop,invoice,37548
+1187,2026-06,North,Seals,workshop,credit_note,-6342
+1188,2026-06,North,Seals,retailer,invoice,26689
+1189,2026-06,North,Pneumatic fittings,manufacturer,invoice,47825
+1190,2026-06,North,Pneumatic fittings,workshop,invoice,17491
+1191,2026-06,North,Pneumatic fittings,retailer,invoice,16994
+1192,2026-06,North,Safety gloves,manufacturer,invoice,33461
+1193,2026-06,North,Safety gloves,workshop,invoice,22884
+1194,2026-06,North,Safety gloves,retailer,invoice,23732
+1195,2026-06,West,Fasteners,manufacturer,invoice,81876
+1196,2026-06,West,Fasteners,workshop,invoice,37840
+1197,2026-06,West,Fasteners,retailer,invoice,35339
+1198,2026-06,West,Bearings,manufacturer,invoice,75268
+1199,2026-06,West,Bearings,workshop,invoice,26074
+1200,2026-06,West,Bearings,retailer,invoice,39310
+1201,2026-06,West,Bearings,retailer,credit_note,-12018
+1202,2026-06,West,Seals,manufacturer,invoice,48516
+1203,2026-06,West,Seals,workshop,invoice,29169
+1204,2026-06,West,Seals,workshop,credit_note,-8918
+1205,2026-06,West,Seals,retailer,invoice,18368
+1206,2026-06,West,Pneumatic fittings,manufacturer,invoice,47375
+1207,2026-06,West,Pneumatic fittings,workshop,invoice,16202
+1208,2026-06,West,Pneumatic fittings,retailer,invoice,15795
+1209,2026-06,West,Safety gloves,manufacturer,invoice,30337
+1210,2026-06,West,Safety gloves,workshop,invoice,20020
+1211,2026-06,West,Safety gloves,retailer,invoice,22104
+1212,2026-06,South,Fasteners,manufacturer,invoice,81622
+1213,2026-06,South,Fasteners,workshop,invoice,41575
+1214,2026-06,South,Fasteners,retailer,invoice,38111
+1215,2026-06,South,Bearings,manufacturer,invoice,81244
+1216,2026-06,South,Bearings,workshop,invoice,29694
+1217,2026-06,South,Bearings,retailer,invoice,43796
+1218,2026-06,South,Bearings,retailer,credit_note,-12628
+1219,2026-06,South,Seals,manufacturer,invoice,51074
+1220,2026-06,South,Seals,workshop,invoice,20575
+1221,2026-06,South,Seals,retailer,invoice,19022
+1222,2026-06,South,Pneumatic fittings,manufacturer,invoice,54446
+1223,2026-06,South,Pneumatic fittings,workshop,invoice,19361
+1224,2026-06,South,Pneumatic fittings,retailer,invoice,18033
+1225,2026-06,South,Safety gloves,manufacturer,invoice,34746
+1226,2026-06,South,Safety gloves,workshop,invoice,24077
+1227,2026-06,South,Safety gloves,retailer,invoice,34504
+1228,2026-06,South,Safety gloves,retailer,credit_note,-9949
+1229,2026-06,Export,Fasteners,manufacturer,invoice,60.5
+1230,2026-06,Export,Fasteners,workshop,invoice,37.8
+1231,2026-06,Export,Fasteners,workshop,credit_note,-8.9
+1232,2026-06,Export,Fasteners,retailer,invoice,26.8
+1233,2026-06,Export,Bearings,manufacturer,invoice,53.0
+1234,2026-06,Export,Bearings,workshop,invoice,19.8
+1235,2026-06,Export,Bearings,retailer,invoice,20.1
+1236,2026-06,Export,Seals,manufacturer,invoice,37.8
+1237,2026-06,Export,Seals,workshop,invoice,16.1
+1238,2026-06,Export,Seals,retailer,invoice,17.5
+1239,2026-06,Export,Seals,retailer,credit_note,-4.1
+1240,2026-06,Export,Pneumatic fittings,manufacturer,invoice,42.4
+1241,2026-06,Export,Pneumatic fittings,workshop,invoice,15.3
+1242,2026-06,Export,Pneumatic fittings,retailer,invoice,15.4
+1243,2026-06,Export,Safety gloves,manufacturer,invoice,18.4
+1244,2026-06,Export,Safety gloves,manufacturer,credit_note,-4.3
+1245,2026-06,Export,Safety gloves,workshop,invoice,8.7
+1246,2026-06,Export,Safety gloves,retailer,invoice,9.5
+1247,2026-07,North,Fasteners,manufacturer,invoice,94728
+1248,2026-07,North,Fasteners,workshop,invoice,45592
+1249,2026-07,North,Fasteners,retailer,invoice,42550
+1250,2026-07,North,Bearings,manufacturer,invoice,101776
+1251,2026-07,North,Bearings,manufacturer,credit_note,-13348
+1252,2026-07,North,Bearings,workshop,invoice,33106
+1253,2026-07,North,Bearings,retailer,invoice,35472
+1254,2026-07,North,Seals,manufacturer,invoice,72297
+1255,2026-07,North,Seals,workshop,invoice,33897
+1256,2026-07,North,Seals,workshop,credit_note,-4446
+1257,2026-07,North,Seals,retailer,invoice,25073
+1258,2026-07,North,Pneumatic fittings,manufacturer,invoice,52692
+1259,2026-07,North,Pneumatic fittings,manufacturer,credit_note,-6911
+1260,2026-07,North,Pneumatic fittings,workshop,invoice,16509
+1261,2026-07,North,Pneumatic fittings,retailer,invoice,16370
+1262,2026-07,North,Safety gloves,manufacturer,invoice,31894
+1263,2026-07,North,Safety gloves,workshop,invoice,21555
+1264,2026-07,North,Safety gloves,retailer,invoice,22890
+1265,2026-07,West,Fasteners,manufacturer,invoice,74656
+1266,2026-07,West,Fasteners,workshop,invoice,37964
+1267,2026-07,West,Fasteners,retailer,invoice,35302
+1268,2026-07,West,Bearings,manufacturer,invoice,74216
+1269,2026-07,West,Bearings,workshop,invoice,26036
+1270,2026-07,West,Bearings,retailer,invoice,26289
+1271,2026-07,West,Seals,manufacturer,invoice,48670
+1272,2026-07,West,Seals,workshop,invoice,19527
+1273,2026-07,West,Seals,retailer,invoice,16770
+1274,2026-07,West,Pneumatic fittings,manufacturer,invoice,58603
+1275,2026-07,West,Pneumatic fittings,manufacturer,credit_note,-15587
+1276,2026-07,West,Pneumatic fittings,workshop,invoice,15712
+1277,2026-07,West,Pneumatic fittings,retailer,invoice,20189
+1278,2026-07,West,Pneumatic fittings,retailer,credit_note,-5370
+1279,2026-07,West,Safety gloves,manufacturer,invoice,29251
+1280,2026-07,West,Safety gloves,workshop,invoice,18715
+1281,2026-07,West,Safety gloves,retailer,invoice,19642
+1282,2026-07,South,Fasteners,manufacturer,invoice,82746
+1283,2026-07,South,Fasteners,workshop,invoice,37952
+1284,2026-07,South,Fasteners,retailer,invoice,35807
+1285,2026-07,South,Bearings,manufacturer,invoice,96216
+1286,2026-07,South,Bearings,manufacturer,credit_note,-19989
+1287,2026-07,South,Bearings,workshop,invoice,28538
+1288,2026-07,South,Bearings,retailer,invoice,28383
+1289,2026-07,South,Seals,manufacturer,invoice,48864
+1290,2026-07,South,Seals,workshop,invoice,20633
+1291,2026-07,South,Seals,retailer,invoice,17624
+1292,2026-07,South,Pneumatic fittings,manufacturer,invoice,51429
+1293,2026-07,South,Pneumatic fittings,workshop,invoice,18580
+1294,2026-07,South,Pneumatic fittings,retailer,invoice,22816
+1295,2026-07,South,Pneumatic fittings,retailer,credit_note,-4740
+1296,2026-07,South,Safety gloves,manufacturer,invoice,33428
+1297,2026-07,South,Safety gloves,workshop,invoice,21768
+1298,2026-07,South,Safety gloves,retailer,invoice,23735
+1299,2026-07,Export,Fasteners,manufacturer,invoice,56.8
+1300,2026-07,Export,Fasteners,workshop,invoice,27.6
+1301,2026-07,Export,Fasteners,retailer,invoice,25.0
+1302,2026-07,Export,Bearings,manufacturer,invoice,53.1
+1303,2026-07,Export,Bearings,workshop,invoice,19.2
+1304,2026-07,Export,Bearings,retailer,invoice,19.9
+1305,2026-07,Export,Seals,manufacturer,invoice,35.9
+1306,2026-07,Export,Seals,workshop,invoice,24.6
+1307,2026-07,Export,Seals,workshop,credit_note,-8.9
+1308,2026-07,Export,Seals,retailer,invoice,13.8
+1309,2026-07,Export,Pneumatic fittings,manufacturer,invoice,41.2
+1310,2026-07,Export,Pneumatic fittings,workshop,invoice,15.2
+1311,2026-07,Export,Pneumatic fittings,retailer,invoice,14.2
+1312,2026-07,Export,Safety gloves,manufacturer,invoice,13.0
+1313,2026-07,Export,Safety gloves,workshop,invoice,13.5
+1314,2026-07,Export,Safety gloves,workshop,credit_note,-4.9
+1315,2026-07,Export,Safety gloves,retailer,invoice,9.5
+1316,2026-08,North,Fasteners,manufacturer,invoice,88285
+1317,2026-08,North,Fasteners,workshop,invoice,53715
+1318,2026-08,North,Fasteners,workshop,credit_note,-10566
+1319,2026-08,North,Fasteners,retailer,invoice,38134
+1320,2026-08,North,Bearings,manufacturer,invoice,82369
+1321,2026-08,North,Bearings,workshop,invoice,30804
+1322,2026-08,North,Bearings,retailer,invoice,31367
+1323,2026-08,North,Seals,manufacturer,invoice,65216
+1324,2026-08,North,Seals,workshop,invoice,25864
+1325,2026-08,North,Seals,retailer,invoice,22743
+1326,2026-08,North,Pneumatic fittings,manufacturer,invoice,49814
+1327,2026-08,North,Pneumatic fittings,manufacturer,credit_note,-9799
+1328,2026-08,North,Pneumatic fittings,workshop,invoice,14448
+1329,2026-08,North,Pneumatic fittings,retailer,invoice,13964
+1330,2026-08,North,Safety gloves,manufacturer,invoice,30035
+1331,2026-08,North,Safety gloves,workshop,invoice,25362
+1332,2026-08,North,Safety gloves,workshop,credit_note,-4989
+1333,2026-08,North,Safety gloves,retailer,invoice,20712
+1334,2026-08,West,Fasteners,manufacturer,invoice,69855
+1335,2026-08,West,Fasteners,workshop,invoice,33685
+1336,2026-08,West,Fasteners,retailer,invoice,30233
+1337,2026-08,West,Bearings,manufacturer,invoice,61863
+1338,2026-08,West,Bearings,workshop,invoice,23840
+1339,2026-08,West,Bearings,retailer,invoice,35036
+1340,2026-08,West,Bearings,retailer,credit_note,-10915
+1341,2026-08,West,Seals,manufacturer,invoice,43599
+1342,2026-08,West,Seals,workshop,invoice,25458
+1343,2026-08,West,Seals,workshop,credit_note,-7931
+1344,2026-08,West,Seals,retailer,invoice,15360
+1345,2026-08,West,Pneumatic fittings,manufacturer,invoice,38430
+1346,2026-08,West,Pneumatic fittings,workshop,invoice,14480
+1347,2026-08,West,Pneumatic fittings,retailer,invoice,14039
+1348,2026-08,West,Safety gloves,manufacturer,invoice,25821
+1349,2026-08,West,Safety gloves,workshop,invoice,17003
+1350,2026-08,West,Safety gloves,retailer,invoice,18438
+1351,2026-08,South,Fasteners,manufacturer,invoice,90839
+1352,2026-08,South,Fasteners,manufacturer,credit_note,-17845
+1353,2026-08,South,Fasteners,workshop,invoice,34550
+1354,2026-08,South,Fasteners,retailer,invoice,33549
+1355,2026-08,South,Bearings,manufacturer,invoice,72430
+1356,2026-08,South,Bearings,workshop,invoice,25928
+1357,2026-08,South,Bearings,retailer,invoice,25718
+1358,2026-08,South,Seals,manufacturer,invoice,45019
+1359,2026-08,South,Seals,workshop,invoice,18471
+1360,2026-08,South,Seals,retailer,invoice,20192
+1361,2026-08,South,Seals,retailer,credit_note,-3967
+1362,2026-08,South,Pneumatic fittings,manufacturer,invoice,47365
+1363,2026-08,South,Pneumatic fittings,workshop,invoice,16875
+1364,2026-08,South,Pneumatic fittings,retailer,invoice,15626
+1365,2026-08,South,Safety gloves,manufacturer,invoice,29586
+1366,2026-08,South,Safety gloves,workshop,invoice,20371
+1367,2026-08,South,Safety gloves,retailer,invoice,22328
+1368,2026-08,Export,Fasteners,manufacturer,invoice,62.3
+1369,2026-08,Export,Fasteners,manufacturer,credit_note,-11.8
+1370,2026-08,Export,Fasteners,workshop,invoice,24.9
+1371,2026-08,Export,Fasteners,retailer,invoice,22.7
+1372,2026-08,Export,Bearings,manufacturer,invoice,46.4
+1373,2026-08,Export,Bearings,workshop,invoice,17.0
+1374,2026-08,Export,Bearings,retailer,invoice,18.1
+1375,2026-08,Export,Seals,manufacturer,invoice,32.6
+1376,2026-08,Export,Seals,workshop,invoice,17.5
+1377,2026-08,Export,Seals,workshop,credit_note,-3.3
+1378,2026-08,Export,Seals,retailer,invoice,11.6
+1379,2026-08,Export,Pneumatic fittings,manufacturer,invoice,35.8
+1380,2026-08,Export,Pneumatic fittings,workshop,invoice,13.8
+1381,2026-08,Export,Pneumatic fittings,retailer,invoice,13.1
+1382,2026-08,Export,Safety gloves,manufacturer,invoice,11.7
+1383,2026-08,Export,Safety gloves,workshop,invoice,8.1
+1384,2026-08,Export,Safety gloves,retailer,invoice,8.0
+1385,2026-09,North,Fasteners,manufacturer,invoice,101897
+1386,2026-09,North,Fasteners,workshop,invoice,50702
+1387,2026-09,North,Fasteners,retailer,invoice,59552
+1388,2026-09,North,Fasteners,retailer,credit_note,-12681
+1389,2026-09,North,Bearings,manufacturer,invoice,100736
+1390,2026-09,North,Bearings,workshop,invoice,37617
+1391,2026-09,North,Bearings,retailer,invoice,36271
+1392,2026-09,North,Seals,manufacturer,invoice,77424
+1393,2026-09,North,Seals,workshop,invoice,33546
+1394,2026-09,North,Seals,retailer,invoice,28499
+1395,2026-09,North,Pneumatic fittings,manufacturer,invoice,62552
+1396,2026-09,North,Pneumatic fittings,manufacturer,credit_note,-13320
+1397,2026-09,North,Pneumatic fittings,workshop,invoice,23132
+1398,2026-09,North,Pneumatic fittings,workshop,credit_note,-4926
+1399,2026-09,North,Pneumatic fittings,retailer,invoice,17590
+1400,2026-09,North,Safety gloves,manufacturer,invoice,35670
+1401,2026-09,North,Safety gloves,workshop,invoice,23187
+1402,2026-09,North,Safety gloves,retailer,invoice,24812
+1403,2026-09,West,Fasteners,manufacturer,invoice,78405
+1404,2026-09,West,Fasteners,workshop,invoice,40356
+1405,2026-09,West,Fasteners,retailer,invoice,35931
+1406,2026-09,West,Bearings,manufacturer,invoice,95104
+1407,2026-09,West,Bearings,manufacturer,credit_note,-16380
+1408,2026-09,West,Bearings,workshop,invoice,28814
+1409,2026-09,West,Bearings,retailer,invoice,27352
+1410,2026-09,West,Seals,manufacturer,invoice,51241
+1411,2026-09,West,Seals,workshop,invoice,20975
+1412,2026-09,West,Seals,retailer,invoice,18982
+1413,2026-09,West,Pneumatic fittings,manufacturer,invoice,47038
+1414,2026-09,West,Pneumatic fittings,workshop,invoice,20873
+1415,2026-09,West,Pneumatic fittings,workshop,credit_note,-3595
+1416,2026-09,West,Pneumatic fittings,retailer,invoice,16548
+1417,2026-09,West,Safety gloves,manufacturer,invoice,30523
+1418,2026-09,West,Safety gloves,workshop,invoice,20824
+1419,2026-09,West,Safety gloves,retailer,invoice,26364
+1420,2026-09,West,Safety gloves,retailer,credit_note,-4541
+1421,2026-09,South,Fasteners,manufacturer,invoice,89268
+1422,2026-09,South,Fasteners,workshop,invoice,41828
+1423,2026-09,South,Fasteners,retailer,invoice,57236
+1424,2026-09,South,Fasteners,retailer,credit_note,-17584
+1425,2026-09,South,Bearings,manufacturer,invoice,85033
+1426,2026-09,South,Bearings,workshop,invoice,31706
+1427,2026-09,South,Bearings,retailer,invoice,32169
+1428,2026-09,South,Seals,manufacturer,invoice,50292
+1429,2026-09,South,Seals,workshop,invoice,22382
+1430,2026-09,South,Seals,retailer,invoice,19403
+1431,2026-09,South,Pneumatic fittings,manufacturer,invoice,54229
+1432,2026-09,South,Pneumatic fittings,workshop,invoice,20907
+1433,2026-09,South,Pneumatic fittings,retailer,invoice,28503
+1434,2026-09,South,Pneumatic fittings,retailer,credit_note,-8757
+1435,2026-09,South,Safety gloves,manufacturer,invoice,35952
+1436,2026-09,South,Safety gloves,workshop,invoice,24494
+1437,2026-09,South,Safety gloves,retailer,invoice,25064
+1438,2026-09,Export,Fasteners,manufacturer,invoice,59.7
+1439,2026-09,Export,Fasteners,workshop,invoice,29.1
+1440,2026-09,Export,Fasteners,retailer,invoice,27.5
+1441,2026-09,Export,Bearings,manufacturer,invoice,58.2
+1442,2026-09,Export,Bearings,workshop,invoice,21.4
+1443,2026-09,Export,Bearings,retailer,invoice,21.0
+1444,2026-09,Export,Seals,manufacturer,invoice,38.8
+1445,2026-09,Export,Seals,workshop,invoice,17.3
+1446,2026-09,Export,Seals,retailer,invoice,21.2
+1447,2026-09,Export,Seals,retailer,credit_note,-7.5
+1448,2026-09,Export,Pneumatic fittings,manufacturer,invoice,45.2
+1449,2026-09,Export,Pneumatic fittings,workshop,invoice,15.9
+1450,2026-09,Export,Pneumatic fittings,retailer,invoice,15.8
+1451,2026-09,Export,Safety gloves,manufacturer,invoice,22.3
+1452,2026-09,Export,Safety gloves,manufacturer,credit_note,-7.9
+1453,2026-09,Export,Safety gloves,workshop,invoice,9.4
+1454,2026-09,Export,Safety gloves,retailer,invoice,9.6
+1455,2026-10,North,Fasteners,manufacturer,invoice,104097
+1456,2026-10,North,Fasteners,workshop,invoice,51560
+1457,2026-10,North,Fasteners,retailer,invoice,48686
+1458,2026-10,North,Bearings,manufacturer,invoice,96969
+1459,2026-10,North,Bearings,workshop,invoice,38656
+1460,2026-10,North,Bearings,retailer,invoice,35999
+1461,2026-10,North,Seals,manufacturer,invoice,76368
+1462,2026-10,North,Seals,workshop,invoice,51019
+1463,2026-10,North,Seals,workshop,credit_note,-16691
+1464,2026-10,North,Seals,retailer,invoice,28492
+1465,2026-10,North,Pneumatic fittings,manufacturer,invoice,50604
+1466,2026-10,North,Pneumatic fittings,workshop,invoice,19180
+1467,2026-10,North,Pneumatic fittings,retailer,invoice,17719
+1468,2026-10,North,Safety gloves,manufacturer,invoice,36168
+1469,2026-10,North,Safety gloves,workshop,invoice,25733
+1470,2026-10,North,Safety gloves,retailer,invoice,37384
+1471,2026-10,North,Safety gloves,retailer,credit_note,-12230
+1472,2026-10,West,Fasteners,manufacturer,invoice,86103
+1473,2026-10,West,Fasteners,workshop,invoice,40713
+1474,2026-10,West,Fasteners,retailer,invoice,38287
+1475,2026-10,West,Bearings,manufacturer,invoice,79601
+1476,2026-10,West,Bearings,workshop,invoice,29345
+1477,2026-10,West,Bearings,retailer,invoice,30372
+1478,2026-10,West,Seals,manufacturer,invoice,68181
+1479,2026-10,West,Seals,manufacturer,credit_note,-17761
+1480,2026-10,West,Seals,workshop,invoice,29498
+1481,2026-10,West,Seals,workshop,credit_note,-7684
+1482,2026-10,West,Seals,retailer,invoice,19410
+1483,2026-10,West,Pneumatic fittings,manufacturer,invoice,45905
+1484,2026-10,West,Pneumatic fittings,workshop,invoice,17968
+1485,2026-10,West,Pneumatic fittings,retailer,invoice,17048
+1486,2026-10,West,Safety gloves,manufacturer,invoice,32467
+1487,2026-10,West,Safety gloves,workshop,invoice,22017
+1488,2026-10,West,Safety gloves,retailer,invoice,21869
+1489,2026-10,South,Fasteners,manufacturer,invoice,90563
+1490,2026-10,South,Fasteners,workshop,invoice,44420
+1491,2026-10,South,Fasteners,retailer,invoice,41101
+1492,2026-10,South,Bearings,manufacturer,invoice,100282
+1493,2026-10,South,Bearings,manufacturer,credit_note,-16197
+1494,2026-10,South,Bearings,workshop,invoice,32323
+1495,2026-10,South,Bearings,retailer,invoice,31059
+1496,2026-10,South,Seals,manufacturer,invoice,50721
+1497,2026-10,South,Seals,workshop,invoice,22555
+1498,2026-10,South,Seals,retailer,invoice,20151
+1499,2026-10,South,Pneumatic fittings,manufacturer,invoice,66633
+1500,2026-10,South,Pneumatic fittings,manufacturer,credit_note,-10762
+1501,2026-10,South,Pneumatic fittings,workshop,invoice,20247
+1502,2026-10,South,Pneumatic fittings,retailer,invoice,19935
+1503,2026-10,South,Safety gloves,manufacturer,invoice,36752
+1504,2026-10,South,Safety gloves,workshop,invoice,26458
+1505,2026-10,South,Safety gloves,retailer,invoice,26251
+1506,2026-10,Export,Fasteners,manufacturer,invoice,62.4
+1507,2026-10,Export,Fasteners,workshop,invoice,30.6
+1508,2026-10,Export,Fasteners,retailer,invoice,39.8
+1509,2026-10,Export,Fasteners,retailer,credit_note,-12.2
+1510,2026-10,Export,Bearings,manufacturer,invoice,56.0
+1511,2026-10,Export,Bearings,workshop,invoice,20.9
+1512,2026-10,Export,Bearings,retailer,invoice,20.6
+1513,2026-10,Export,Seals,manufacturer,invoice,38.2
+1514,2026-10,Export,Seals,workshop,invoice,17.7
+1515,2026-10,Export,Seals,retailer,invoice,14.6
+1516,2026-10,Export,Pneumatic fittings,manufacturer,invoice,44.2
+1517,2026-10,Export,Pneumatic fittings,workshop,invoice,16.7
+1518,2026-10,Export,Pneumatic fittings,retailer,invoice,15.6
+1519,2026-10,Export,Safety gloves,manufacturer,invoice,19.9
+1520,2026-10,Export,Safety gloves,manufacturer,credit_note,-6.1
+1521,2026-10,Export,Safety gloves,workshop,invoice,9.7
+1522,2026-10,Export,Safety gloves,retailer,invoice,10.4
+1523,2026-04,West,Fasteners,manufacturer,invoice,81574
+1524,2026-04,West,Fasteners,workshop,invoice,48867
+1525,2026-04,West,Fasteners,workshop,credit_note,-13314
+1526,2026-04,West,Fasteners,retailer,invoice,35515
+1527,2026-04,West,Bearings,manufacturer,invoice,73360
+1528,2026-04,West,Bearings,workshop,invoice,26163
+1529,2026-04,West,Bearings,retailer,invoice,28321
+1530,2026-04,West,Seals,manufacturer,invoice,46774
+1531,2026-04,West,Seals,workshop,invoice,26411
+1532,2026-04,West,Seals,workshop,credit_note,-7196
+1533,2026-04,West,Seals,retailer,invoice,17276
+1534,2026-04,West,Pneumatic fittings,manufacturer,invoice,45223
+1535,2026-04,West,Pneumatic fittings,workshop,invoice,15062
+1536,2026-04,West,Pneumatic fittings,retailer,invoice,16271
+1537,2026-04,West,Safety gloves,manufacturer,invoice,30455
+1538,2026-04,West,Safety gloves,workshop,invoice,18588
+1539,2026-04,West,Safety gloves,retailer,invoice,21594
