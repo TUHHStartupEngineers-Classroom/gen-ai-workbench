@@ -52,7 +52,7 @@ Start OpenCode fresh from the repository root and send:
 Which five products in a05/tasks/warmup/price_list.csv had the largest price increase in percent from 2025 to 2026? Write a Python script a05/output/warmup.py, run it, and show your arithmetic.
 ```
 
-Allow the edit and the command when OpenCode asks. Then open `a05/output/warmup.py` and find the line that computes the percentage. That is where an analytic choice sits in a script.
+Allow the edit and the command when OpenCode asks. Then open `a05/output/warmup.py` and find the line that computes the percentage. Which number does it divide by? Would the top five change if you ranked by euros instead of percent? That is where an analytic choice sits in a script: in one line.
 
 ## Lab
 

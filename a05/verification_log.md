@@ -2,7 +2,7 @@
 
 One row per check: **claim** (what the report says) → **route** (how you checked it) → **result** (match or mismatch, and the difference) → **cause** (why) → **action** (what you did or will do).
 
-Routes, from weak to strong independence (the independence ladder): ask the same agent again < rerun the same prompt < a fresh session with a differently worded question < the raw rows in the CSV < a figure from another system or person (Controlling).
+Routes, from weak to strong independence (the independence ladder): ask the same agent again < rerun the same prompt in a new session < a fresh session with a differently worded question < the raw rows in the CSV < a figure from another system or person (Controlling).
 
 **Name:**
 
